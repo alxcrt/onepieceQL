@@ -1,9 +1,8 @@
-import axios from "axios";
 import * as cheerio from "cheerio";
 import cliProgress from "cli-progress";
 
-import { BASE_URL, PATHS } from "../consts";
-import { getInfoFromAside, wait } from "../utils";
+import { PATHS } from "../consts";
+import { getInfoFromAside, getPageHtml, mapSlowly } from "../utils";
 
 const charactersInfoBar = new cliProgress.SingleBar(
   {
@@ -23,11 +22,9 @@ interface CharacterMetadata {
 }
 
 async function getCanonCharactersMetadata() {
-  const axiosResponse = await axios.get(
-    BASE_URL + PATHS.ONE_PIECE_CANON_CHARACTERS
-  );
+  const html = await getPageHtml(PATHS.ONE_PIECE_CANON_CHARACTERS);
 
-  const $ = cheerio.load(axiosResponse.data);
+  const $ = cheerio.load(`<div id="mw-content-text">${html}</div>`);
 
   const charactersMetadata: Array<CharacterMetadata> = [];
 
@@ -55,7 +52,7 @@ async function getCanonCharactersMetadata() {
 }
 
 async function getCanonCharacterInfo(character: CharacterMetadata) {
-  const info = await getInfoFromAside(BASE_URL + character.href);
+  const info = await getInfoFromAside(character.href);
   return {
     id: character.id,
     href: character.href,
@@ -64,24 +61,20 @@ async function getCanonCharacterInfo(character: CharacterMetadata) {
 }
 
 async function getCanonCharacters(delay: number = 1000, limit: number = 0) {
-  const charactersInfo: Array<any> = [];
-
-  const charactersMetadata = await getCanonCharactersMetadata();
+  const all = await getCanonCharactersMetadata();
+  const charactersMetadata = limit ? all.slice(0, limit) : all;
 
   charactersInfoBar.start(charactersMetadata.length, 0);
 
-  let i = 0;
-  for (const character of charactersMetadata) {
-    const characterInfo = await getCanonCharacterInfo(character);
-    charactersInfo.push({ name: character.name, ...characterInfo });
-
-    charactersInfoBar.update(i++);
-
-    // if limit is set, break the loop
-    if (limit && i >= limit) break;
-
-    await wait(delay);
-  }
+  const charactersInfo = await mapSlowly(
+    charactersMetadata,
+    async (character) => {
+      const info = await getCanonCharacterInfo(character);
+      charactersInfoBar.increment();
+      return { name: character.name, ...info };
+    },
+    { delay }
+  );
 
   charactersInfoBar.stop();
 

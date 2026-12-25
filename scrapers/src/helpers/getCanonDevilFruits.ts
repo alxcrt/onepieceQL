@@ -1,9 +1,8 @@
-import axios from "axios";
 import * as cheerio from "cheerio";
 import cliProgress from "cli-progress";
 
-import { BASE_URL, DevilFruitType, PATHS } from "../consts";
-import { getInfoFromAside, wait } from "../utils";
+import { DevilFruitType, PATHS } from "../consts";
+import { getInfoFromAside, getPageHtml, mapSlowly } from "../utils";
 
 const devilFruitsInfoBar = new cliProgress.SingleBar(
   {
@@ -26,11 +25,9 @@ interface DevilFruitMetadata {
 async function getCanonDevilFruitsMetadata() {
   const devilFruitsMetadata: Array<DevilFruitMetadata> = [];
   let id = 0;
-  const axiosResponse = await axios.get(
-    BASE_URL + PATHS.ONE_PIECE_CANON_DEVIL_FRUITS
-  );
+  const html = await getPageHtml(PATHS.ONE_PIECE_CANON_DEVIL_FRUITS);
 
-  const $ = cheerio.load(axiosResponse.data);
+  const $ = cheerio.load(`<div id="mw-content-text">${html}</div>`);
 
   $("table[title='Devil Fruits Navibox']")
     .find("tbody")
@@ -109,7 +106,7 @@ async function getCanonDevilFruitsMetadata() {
 }
 
 async function getCanonDevilFruitInfo(devilFruit: DevilFruitMetadata) {
-  const info = await getInfoFromAside(BASE_URL + devilFruit.href);
+  const info = await getInfoFromAside(devilFruit.href);
   return {
     id: devilFruit.id,
     href: devilFruit.href,
@@ -119,27 +116,20 @@ async function getCanonDevilFruitInfo(devilFruit: DevilFruitMetadata) {
 }
 
 async function getCanonDevilFruits(delay: number = 1000, limit: number = 0) {
-  const devilFruitsInfo: Array<any> = [];
-
-  const devilFruitsMetadata = await getCanonDevilFruitsMetadata();
+  const all = await getCanonDevilFruitsMetadata();
+  const devilFruitsMetadata = limit ? all.slice(0, limit) : all;
 
   devilFruitsInfoBar.start(devilFruitsMetadata.length, 0);
 
-  let i = 0;
-
-  for (const devilFruit of devilFruitsMetadata) {
-    const devilFruitInfo = await getCanonDevilFruitInfo(devilFruit);
-    devilFruitsInfo.push({ name: devilFruit.name, ...devilFruitInfo });
-
-    // update the progress bar
-    devilFruitsInfoBar.update(i++);
-
-    // if limit is set, break the loop
-    if (limit && i >= limit) break;
-
-    // wait for the delay to avoid rate limiting
-    await wait(delay);
-  }
+  const devilFruitsInfo = await mapSlowly(
+    devilFruitsMetadata,
+    async (devilFruit) => {
+      const info = await getCanonDevilFruitInfo(devilFruit);
+      devilFruitsInfoBar.increment();
+      return { name: devilFruit.name, ...info };
+    },
+    { delay }
+  );
 
   devilFruitsInfoBar.stop();
 

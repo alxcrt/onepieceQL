@@ -1,4 +1,5 @@
 export const BASE_URL = "https://onepiece.fandom.com";
+export const API_URL = `${BASE_URL}/api.php`;
 
 export const PATHS = {
   ONE_PIECE_CANON_CHARACTERS: "/wiki/List_of_Canon_Characters",
