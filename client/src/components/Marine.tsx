@@ -1,4 +1,5 @@
 import Image from "next/image";
+import WikiImage from "./WikiImage";
 import React from "react";
 
 interface MarineProps {
@@ -20,13 +21,7 @@ export default function Marine({
 
       <div className="w-[220px] h-[220px] mx-auto flex justify-center items-center">
         <div className="w-[220px] h-[220px] bg-black opacity-50 mix-blend-overlay absolute rounded-md"></div>
-        <Image
-          src={image}
-          alt={name}
-          className="mx-auto object-cover object-top rounded-md h-[215px] w-[215px]"
-          width={215}
-          height={215}
-        />
+        <WikiImage src={image} alt={name} />
       </div>
 
       <p className="uppercase text-xl text-center font-playfair font-bold mix-blend-overlay">

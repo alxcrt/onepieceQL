@@ -106,7 +106,7 @@ export default function Home() {
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         placeholder="Search characters e.g. Straw Hat Pirates, Marines, etc"
-        className="lg:w-[75%] p-2 border border-gray-300 rounded-lg text-black mx-auto my-8 font-mono text-xl w-full"
+        className="lg:w-[75%] p-2 border border-gray-300 rounded-lg bg-transparent text-white placeholder:text-gray-300 mx-auto my-8 font-mono text-xl w-full"
       />
 
       {error && <p>Error: {error.message}</p>}

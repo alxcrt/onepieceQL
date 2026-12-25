@@ -1,18 +1,73 @@
 import axios from "axios";
 import * as cheerio from "cheerio";
 import fs from "fs";
+import path from "path";
+
+import { API_URL } from "./consts";
 
 export const wait = (ms: number) =>
   new Promise((resolve) => setTimeout(resolve, ms));
 
 // Utility function to save a JSON file
 export const saveJSON = (data: any, filename: string) => {
-  fs.writeFileSync(filename, JSON.stringify(data, null, 2));
-  fs.writeFileSync(
-    `../../client/scraper_data/${filename}`,
-    JSON.stringify(data, null, 2)
-  );
+  const root = path.join(__dirname, "../..");
+  for (const folder of ["scrapers", "client/scraper_data"]) {
+    fs.writeFileSync(
+      path.join(root, folder, filename),
+      JSON.stringify(data, null, 2) + "\n"
+    );
+  }
 };
+
+/**
+ * The HTML of a wiki page. The pages themselves answer scripts with a 403, the
+ * wiki's own API does not. A busy or failing wiki gets a few more tries.
+ */
+export async function getPageHtml(href: string, tries = 4): Promise<string> {
+  const page = decodeURIComponent(
+    href.replace(/^\/wiki\//, "").split(/[?#]/)[0]
+  );
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const { data } = await axios.get(API_URL, {
+        params: {
+          action: "parse",
+          page,
+          prop: "text",
+          redirects: 1,
+          format: "json",
+          formatversion: 2,
+        },
+        timeout: 20_000,
+      });
+      if (data.error) throw new Error(`${page}: ${data.error.info}`);
+      return data.parse.text;
+    } catch (error) {
+      if (attempt === tries) throw error;
+      await wait(attempt * 2000);
+    }
+  }
+}
+
+/** Runs `work` on every item, a few at a time, and keeps their order. */
+export async function mapSlowly<T, R>(
+  items: T[],
+  work: (item: T) => Promise<R>,
+  { delay, atOnce = 3 }: { delay: number; atOnce?: number }
+): Promise<R[]> {
+  const results: R[] = new Array(items.length);
+  let next = 0;
+  await Promise.all(
+    Array.from({ length: atOnce }, async () => {
+      while (next < items.length) {
+        const at = next++;
+        results[at] = await work(items[at]);
+        await wait(delay);
+      }
+    })
+  );
+  return results;
+}
 
 // Utility function remove bracketed footnotes
 export const removeFootnotes = (text: string) => {
@@ -20,11 +75,11 @@ export const removeFootnotes = (text: string) => {
 };
 
 // Function to extract information from the aside section of a webpage
-export async function getInfoFromAside(url: string) {
-  // Fetch the webpage content
-  const response = await axios.get(url);
-  // Load the HTML content into cheerio for parsing
-  const $ = cheerio.load(response.data);
+export async function getInfoFromAside(href: string) {
+  // The API leaves out the element the page itself has around the article
+  const $ = cheerio.load(
+    `<div id="mw-content-text">${await getPageHtml(href)}</div>`
+  );
 
   // Object to store all the extracted information
   let info = {};
