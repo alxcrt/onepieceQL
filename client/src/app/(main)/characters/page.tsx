@@ -114,7 +114,7 @@ export default function Home() {
       <div className="grid grid-cols-1 md:grid-cols-3 place-items-center gap-4 p-4">
         {data?.characters.results?.map((character: any, i: number) => (
           <div
-            key={character.name}
+            key={`${character.name} ${i}`}
             ref={
               data.characters.results.length === i + 1 ? lastCharacter : null
             }

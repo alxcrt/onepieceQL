@@ -102,8 +102,8 @@ export async function getInfoFromAside(href: string) {
 
   // Get the image URL
   const img = aside.find("img").attr("src");
-  // remove all after .pnm
-  img && (info["image"] = img.split(".png")[0] + ".png");
+  // The picture itself, without the size the page shows it in
+  img && (info["image"] = img.split("/revision/")[0]);
 
   // Iterate through each section in the aside
   aside.find("aside > section").each((_, sectionBody) => {
