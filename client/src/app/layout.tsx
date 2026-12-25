@@ -36,8 +36,17 @@ const alwaysInMyHeart = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "OnePieceQL",
-  description: "GraphQL API for One Piece",
+  metadataBase: new URL("https://onepieceql.com/"),
+  title: "OnePieceQL, a GraphQL API for One Piece",
+  description:
+    "A free GraphQL API for One Piece data. Search for characters, crews and devil fruits.",
+  authors: [{ name: "Alex Cretu", url: "https://alexcretu.com" }],
+  openGraph: {
+    type: "website",
+    siteName: "OnePieceQL",
+    images: [{ url: "/og.jpg", width: 1280, height: 720 }],
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
