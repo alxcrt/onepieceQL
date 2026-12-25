@@ -50,8 +50,7 @@ export default function RootLayout({
       <head>
         <script
           defer
-          data-domain="onepieceql.com"
-          src="https://plausible.alexcretu.com/js/script.js"
+          src="https://rybbit.alexcretu.com/api/script.js?siteId=09f02c215d3d"
         ></script>
       </head>
       <body
