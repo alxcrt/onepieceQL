@@ -1,11 +1,35 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Pirates from "./characters/components/Pirates";
 import Marines from "./characters/components/Marines";
 import Warlords from "./characters/components/Warlords";
 
+export const metadata: Metadata = { alternates: { canonical: "/" } };
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebAPI",
+  name: "OnePieceQL",
+  url: "https://onepieceql.com/",
+  description: "A free GraphQL API for One Piece data. Search for characters, crews and devil fruits.",
+  image: "https://onepieceql.com/og.jpg",
+  datePublished: "2024-08-13",
+  documentation: "https://onepieceql.com/api/graphql",
+  author: {
+    "@type": "Person",
+    "@id": "https://alexcretu.com/#person",
+    name: "Alex Cretu",
+    url: "https://alexcretu.com"
+  }
+};
+
 export default function Home() {
   return (
     <main className="flex flex-col items-center justify-center space-y-10 px-4 md:space-y-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <h1 className="text-6xl font-bold text-center font-playfair ">
         OnePieceQL <span className="hidden sm:inline">🔥</span>
       </h1>

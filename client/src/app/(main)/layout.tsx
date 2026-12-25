@@ -12,6 +12,13 @@ export default function MainLayout({
       <Nav />
 
       {children}
+
+      <footer className="py-10 text-center font-mono text-sm">
+        Made by{" "}
+        <a className="underline" href="https://alexcretu.com">
+          Alex Cretu
+        </a>
+      </footer>
     </section>
   );
 }
