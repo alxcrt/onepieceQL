@@ -142,14 +142,16 @@ async function seedCharacters() {
         } else {
           return characterInfo["Bounty"];
         }
-      } else if (characterInfo["Total Bounty"]) {
+      } else if (typeof characterInfo["Total Bounty"] === "string") {
+        // Several totals are those of a whole crew, not of this character.
         return characterInfo["Total Bounty"];
       }
     })();
-    characterBounty =
-      characterBounty === "Unknown"
-        ? characterBounty
-        : characterBounty?.replace(/[^\d,]/g, "");
+    // The first amount: the wiki can write an older one right behind it. Marines
+    // have stars instead of an amount, and those are no bounty here.
+    characterBounty = characterBounty?.startsWith("Unknown")
+      ? "Unknown"
+      : characterBounty?.match(/\d{1,3}(?:,\d{3})*/)?.[0];
 
     if ("Devil Fruit" in character) {
       let devilFruitsInfo = character["Devil Fruit"] as any;

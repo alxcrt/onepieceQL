@@ -7,7 +7,7 @@
       "Paramecia",
       "Mythical Zoan"
     ],
-    "description": "The Gomu Gomu no Mi is a Paramecia-type Devil Fruit that grants the user's body the properties of rubber, effectively making them a Rubber Human (ゴム人間, Gomu Ningen?). Originally, the fruit was called Hito Hito no Mi, Model: Nika and classified as a Mythical Zoan-type fruit that allows one to transform into the legendary \"Sun God\" Nika (and gain his rubbery attributes), before being renamed and reclassified by the World Government to hide the truth. In the present, only a few are aware of the fruit's true nature, and its existence was never known to be recorded anywhere.",
+    "description": "The Gomu Gomu no Mi is a Paramecia-type Devil Fruit that grants the user's body the properties of rubber, effectively making them a Rubber Human (ゴム人間, Gomu Ningen?, English: \"Rubber Man/Person\").",
     "image": "https://static.wikia.nocookie.net/onepiece/images/1/12/Gomu_Gomu_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": [
@@ -43,7 +43,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Bara Bara no Mi is a Paramecia-type Devil Fruit that allows the user to split their own body into pieces and control said pieces however they wish, as well as making the user immune to slashing attacks, making the user a Splitting Human (バラバラ人間, Barabara Ningen?). It was eaten by Buggy, albeit by accident as he originally intended to sell it.",
+    "description": "The Bara Bara no Mi is a Paramecia-type Devil Fruit that allows the user to split their own body into pieces and levitate said pieces at will, while granting a passive immunity to all slashes and cuts, making the user a Splitting Human (バラバラ人間, Barabara Ningen?, English: \"Chop-Chop Man/Person\"). It was eaten (accidentally) by Buggy.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/9/9c/Bara_Bara_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "バラバラの実",
@@ -87,7 +87,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Bomu Bomu no Mi is a Paramecia-type Devil Fruit that allows the user to make any part of their body explode, whether it be their limbs, hair, mucus, even breath or cough, making the user a Bomb Human (爆弾人間, Bakudan Ningen?, VIZ: \"Human Dynamite\"). It was eaten by Gem, better known by his Baroque Works alias Mr. 5.",
+    "description": "The Bomu Bomu no Mi is a Paramecia-type Devil Fruit that allows the user to make any part of their body explode, whether it be their limbs, hair, mucus, even breath or cough, making the user a Bomb Human (爆弾人間, Bakudan Ningen?, VIZ: \"Human Dynamite\", Funimation: \"Bomb Man\"). It was eaten by Ganzui, and sometime after its reincarnation it was eaten by Gem, better known by his Baroque Works alias Mr. 5.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/1/1a/Bomu_Bomu_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ボムボムの実",
@@ -96,6 +96,7 @@
       "Fruit Debut": "One Piece Magazine Vol.11",
       "Usage Debut": "Chapter 110; Episode 65",
       "Type": "Paramecia",
+      "Previous User": "Ganzui",
       "Current User": "Gem"
     }
   },
@@ -150,7 +151,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Doru Doru no Mi is a Paramecia-type Devil Fruit that allows the user to create large quantities of candle wax from their body and control it, making the user a Candle Human (ろうそく（キャンドル）人間, Kyandoru Ningen?, VIZ: \"Human Candle\", \"Wax Man\"). It was eaten by Galdino, better known by his Baroque Works alias, Mr. 3.",
+    "description": "The Doru Doru no Mi is a Paramecia-type Devil Fruit that allows the user to create large quantities of candle wax from their body and control it, making the user a Candle Human (ろうそく（キャンドル）人間, Kyandoru Ningen?, VIZ: \"Human Candle\"/\"Wax Man\", Funimation: \"Candle Man\"). It was eaten by Galdino, better known by his Baroque Works alias, Mr. 3.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/5/5f/Doru_Doru_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ドルドルの実",
@@ -172,16 +173,16 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Baku Baku no Mi is a Paramecia-type Devil Fruit that allows the user to eat otherwise-inedible objects, then later manifesting them from their body. It was eaten by Wapol, king of the Black Drum Kingdom.",
+    "description": "The Baku Baku no Mi is a Paramecia-type Devil Fruit that allows the user to eat any object, including living beings, and assimilate it with either their own body or other objects they eat. It was eaten by Wapol.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/c/c6/Baku_Baku_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "バクバクの実",
       "Official English Name": [
         "Munch-Munch Fruit",
-        "Baku Baku Fruit (Manga Entertainment, Odex)*"
+        "Baku Baku Fruit (Manga Entertainment, Odex) *"
       ],
       "Meaning": "Sound of Chomping",
-      "Fruit Debut": "One Piece Magazine Vol.9",
+      "Fruit Debut": "One Piece Magazine Vol.9; Nami Deerest",
       "Usage Debut": "Chapter 131; Episode 79",
       "Type": "Paramecia",
       "Current User": "Wapol"
@@ -239,7 +240,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The main strength of this fruit is that it allows the user to sprout long and sharp spikes from their body. This means that the user can transform any of their body parts, be it their arms, feet, facial features or even hair, into a deadly spear and quickly impale anything in their way.",
+    "description": "The Toge Toge no Mi is a Paramecia-type Devil Fruit that allows the user to grow spikes on any part of their body, and turn any body part entirely into a spike, making the user a Spike Human (棘人間, Toge Ningen?, VIZ: \"Human Spike\"). It was eaten by former Baroque Works agent Zala, better known by her alias Miss Doublefinger.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/e/ee/Toge_Toge_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "トゲトゲの実",
@@ -299,7 +300,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Ito Ito no Mi is a Paramecia-type Devil Fruit that allows the user to create and manipulate strings, making the user a String Human (糸人間, Ito Ningen?). It was eaten by the former Warlord of the Sea Donquixote Doflamingo.",
+    "description": "The Ito Ito no Mi is a Paramecia-type Devil Fruit that allows the user to create and manipulate strings, making the user a String Human (糸人間, Ito Ningen?, English: \"String-Man\"). It was eaten by the former Warlord of the Sea Donquixote Doflamingo.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/a/ae/Ito_Ito_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "イトイトの実",
@@ -308,7 +309,10 @@
       "Fruit Debut": "Chapter 782; Episode 723",
       "Usage Debut": "Chapter 234; Episode 151",
       "Type": "Paramecia",
-      "Current User": "Donquixote Doflamingo"
+      "Current User": [
+        "Donquixote Doflamingo",
+        "S-Flamingo (Artificial)"
+      ]
     }
   },
   {
@@ -318,7 +322,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Noro Noro no Mi is a Paramecia-type Devil Fruit that allows the user to emit beams which temporarily slow down their target, making the user a Noroma Human (ノロマ人間, Noroma Ningen?, Viz: \"Slowpoke Human\"). It was eaten by Foxy the Silver Fox.",
+    "description": "The Noro Noro no Mi is a Paramecia-type Devil Fruit that allows the user to emit beams which temporarily slow down their target, making the user a Noroma Human (ノロマ人間, Noroma Ningen?, VIZ: \"Slowpoke Human\", Funimation: \"Slow Motion Man\"). It was eaten by Foxy the Silver Fox.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/7/7a/Noro_Noro_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ノロノロの実",
@@ -336,7 +340,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Doa Doa no Mi is a Paramecia-type Devil Fruit that allows the user to create doors through anything they touch, making the user a Door Human (ドア人間, Doa Ningen?). The doors they create can be created from any part of their body, from the palm of their hands to their whole body itself, and usually take the shape and form of the body part creating it. The doors remain as passageways anyone can pass through until closed completely. It was eaten by Blueno.",
+    "description": "The Doa Doa no Mi is a Paramecia-type Devil Fruit that allows the user to create doors through anything they touch, making the user a Door Human (ドア人間, Doa Ningen?, VIZ: \"Door-Door Man\", Funimation: \"Door Man\"). The doors they create can be created from any part of their body, from the palm of their hands to their whole body itself, and usually take the shape and form of the body part creating it. The doors remain as passageways anyone can pass through until closed completely. It was eaten by Blueno.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/0/04/Doa_Doa_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ドアドアの実",
@@ -354,7 +358,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Awa Awa no Mi is a Paramecia type Devil Fruit that allows the user to emit and control soap and bubbles that can not only clean off dirt but can also \"clean off\" power, making the user a Soap Human (石鹸人間, Sekken Ningen?). It was eaten by Kalifa, who received it from Spandam.",
+    "description": "The Awa Awa no Mi is a Paramecia type Devil Fruit that allows the user to emit and control soap and bubbles that can not only clean off dirt but can also \"clean off\" power, making the user a Soap Human (石鹸人間, Sekken Ningen?, English: \"Soap Human/Person\"). It was eaten by Kalifa, who received it from Spandam.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/5/51/Awa_Awa_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "アワアワの実",
@@ -409,7 +413,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Shari Shari no Mi is a Paramecia-type Devil Fruit that allows the user to transform their arms and feet into wheels, making the user a Wheel Human (車輪人間, Sharin Ningen?). It was eaten by Sharinguru.",
+    "description": "The Shari Shari no Mi is a Paramecia-type Devil Fruit that allows the user to rotate their body parts like wheels, making the user a Wheel Human (車輪人間, Sharin Ningen?). It was eaten by Sharinguru.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/f/f4/Sharinguru_Manga_Infobox.png",
     "Statistics": {
       "Japanese Name": "シャリシャリの実",
@@ -427,7 +431,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Horo Horo no Mi is a Paramecia-type Devil Fruit that allows the user to conjure ghosts, making the user a Ghost Human (霊体人間, Reitai Ningen?). It was eaten by Perona.",
+    "description": "The Horo Horo no Mi is a Paramecia-type Devil Fruit that allows the user to conjure ghosts, making the user a Ghost Human (霊体人間, Reitai Ningen?). It was eaten by Gill Bastar, and sometime after its reincarnation it was eaten by Perona.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/1/14/Horo_Horo_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ホロホロの実",
@@ -436,6 +440,7 @@
       "Fruit Debut": "One Piece Magazine Vol.17",
       "Usage Debut": "Chapter 442; Episode 337",
       "Type": "Paramecia",
+      "Previous User": "Gill Bastar",
       "Current User": "Perona"
     }
   },
@@ -446,7 +451,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Yomi Yomi no Mi is a spherical-shaped golden fruit with a green stem. On its bottom, it has four stubby growths, making the shape resemble a skull. As with most Devil Fruits, it has swirl patterns throughout.",
+    "description": "The Yomi Yomi no Mi is a Paramecia-type Devil Fruit which strengthens the user's soul to the point where they resurrect after their first death, allowing them to live a second time and to use several other soul-based abilities, making the user a Reviving Human (復活人間, Fukkatsu Ningen?, Funimation: \"Revive Man\"). It was eaten by Brook.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/3/3b/Yomi_Yomi_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ヨミヨミの実",
@@ -465,7 +470,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Kage Kage no Mi is a Paramecia-type Devil Fruit that gives the user the ability to manifest and control shadows of living creatures, including their own, as physical and tangible forms. The user, becoming a Ruler of Shadows (影の支配者, Kage no Shihaisha?, VIZ: Master of Shadows), can steal the shadows of other beings and insert them into different bodies, living or dead, which in the latter case enables the creation of zombies.",
+    "description": "The Kage Kage no Mi is a Paramecia-type Devil Fruit that gives the user the ability to manifest and control shadows of living creatures, including their own, as physical and tangible forms. The user, becoming a Ruler of Shadows (影の支配者, Kage no Shihaisha?, English: Master of Shadows), can steal the shadows of other beings and insert them into different bodies, living or dead, which in the latter case enables the creation of zombies.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/7/7b/Kage_Kage_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "カゲカゲの実",
@@ -484,7 +489,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "It was initially eaten by Absalom, and after his death it was transferred to Shiryu.",
+    "description": "The Suke Suke no Mi is a Paramecia-type Devil Fruit that gives its user the ability to turn themselves and whatever they touch (living or nonliving) invisible, making them a Clear Human (透明人間, Tōmei Ningen?, English: \"Invisible Man\").",
     "image": "https://static.wikia.nocookie.net/onepiece/images/b/bb/Suke_Suke_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "スケスケの実",
@@ -506,13 +511,13 @@
     "types": [
       "Paramecia"
     ],
-    "description": "This fruit's abilities were duplicated in the Seraph S-Bear, via a transfusion of Green Blood.",
+    "description": "The Nikyu Nikyu no Mi is a Paramecia-type Devil Fruit that grants the ability to repel anything via paws permanently manifested on the user's palms, making the user a Paw Human (肉球人間, Nikukyū Ningen?, English version: \"Paw-Palmed Human\"). It was a treasure of the World Nobles before it was stolen and eaten by Bartholomew Kuma.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/e/e4/Nikyu_Nikyu_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ニキュニキュの実",
       "Official English Name": "Paw-Paw Fruit",
       "Meaning": "Paw",
-      "Fruit Debut": "Chapter 1096",
+      "Fruit Debut": "Chapter 1096; Episode 1130",
       "Usage Debut": "Chapter 473; Episode 368",
       "Type": "Paramecia",
       "Current User": [
@@ -546,7 +551,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Jiki Jiki no Mi is a Paramecia-type Devil Fruit which allows the user to create magnetic forces and use them to control metal. It was eaten by Eustass Kid.",
+    "description": "The Jiki Jiki no Mi is a Paramecia-type Devil Fruit which allows the user to create magnetic forces and use them to control metal. It was eaten by John, and sometime after its reincarnation it was eaten by Eustass Kid.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/1/13/Jiki_Jiki_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ジキジキの実",
@@ -555,6 +560,7 @@
       "Fruit Debut": "Episode 1103; One Piece Magazine Vol.14",
       "Usage Debut": "Chapter 504; Episode 398",
       "Type": "Paramecia",
+      "Previous User": "John",
       "Current User": "Eustass Kid"
     }
   },
@@ -565,7 +571,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Ope Ope no Mi is a Paramecia-type Devil Fruit whose ability is to create a spherical domain in which the user can freely rearrange, take apart (without harm), and generally remodel the structure/anatomy of anything and anyone (themselves included) in a \"surgical\" way, making the user a Free Modification Human (改造自在人間, Kaizō Jizai Ningen?). The fruit was eaten by Trafalgar D. Water Law, having been force-fed to him by Donquixote Rosinante. Before Law, the fruit's powers were held by a certain famous doctor.",
+    "description": "The Ope Ope no Mi is a Paramecia-type Devil Fruit that grants the power to create a spherical domain, inside of which the user can freely rearrange, take apart (without harm), and \"surgically\" remodel anything and anyone, including themself, making the user a Free Modification Human (改造自在人間, Kaizō Jizai Ningen?, English: \"Modification Man\"). The fruit was eaten by Trafalgar D. Water Law, having been force-fed to him by Donquixote Rosinante. At some point in the past, the fruit's powers were held by a certain famous doctor.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/0/0e/Ope_Ope_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "オペオペの実",
@@ -585,7 +591,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Shiro Shiro no Mi is a Paramecia-type Devil Fruit that allows the user to become a living fortress, making the user a Castle Human (城人間, Shiro Ningen?). It was eaten by Capone Bege. Its powers were first revealed in the Sabaody Archipelago Arc, but the name of the fruit was not given until the Zou Arc.",
+    "description": "The Shiro Shiro no Mi is a Paramecia-type Devil Fruit that allows the user to become a living fortress, making the user a Castle Human (城人間, Shiro Ningen?, VIZ: \"Castle-Man\"). It was eaten by Capone Bege. Its powers were first revealed in the Sabaody Archipelago Arc, but the name of the fruit was not given until the Zou Arc.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/e/e8/Shiro_Shiro_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "シロシロの実",
@@ -661,7 +667,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Doku Doku no Mi is a Paramecia-type Devil Fruit that grants the user the ability to produce and control different types of poison, as well as grants immunity to all forms of poison, making the user a Poison Human (毒人間, Doku Ningen?). It was eaten by Magellan.",
+    "description": "The Doku Doku no Mi is a Paramecia-type Devil Fruit that grants the user the ability to produce and control all different types of poison, as well as absolute immunity to it, making him or her a Poison Human (毒人間, Doku Ningen?, Viz: \"Poisonous Human\", Funimation: \"Poison Man\"). It was eaten by Magellan.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/2/21/Doku_Doku_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ドクドクの実",
@@ -669,7 +675,10 @@
       "Meaning": "Poison",
       "Usage Debut": "Chapter 528; Episode 425",
       "Type": "Paramecia",
-      "Current User": "Magellan"
+      "Current User": [
+        "Magellan",
+        "S-Wani (Artificial)"
+      ]
     }
   },
   {
@@ -700,7 +709,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Choki Choki no Mi is a Paramecia-type Devil Fruit that allows the user to transform parts of their body into scissors and cut solid objects as if they were paper, making the user a Scissors Human (ハサミ人間, Hasami Ningen?). It was eaten by Inazuma.",
+    "description": "The Choki Choki no Mi is a Paramecia-type Devil Fruit that allows the user to transform parts of their body into scissors and cut solid objects as if they were paper, making the user a Scissors Human (ハサミ人間, Hasami Ningen?, Funimation: \"Scissor Man\"). It was eaten by Inazuma.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/0/0f/Choki_Choki_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "チョキチョキの実",
@@ -721,7 +730,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Gura Gura no Mi is a Paramecia-type Devil Fruit which allows the user to create vibrations, or \"quakes\", making the user a Tremor Human (震動人間, Shindō Ningen?). It was eaten by Edward Newgate, but upon his death, its power was stolen by Marshall D. Teach.",
+    "description": "The Gura Gura no Mi is a Paramecia-type Devil Fruit which allows the user to create vibrations, or \"quakes\", making the user a Tremor Human (震動人間, Shindō Ningen?, English: \"Quake Man\"). It was eaten by Edward Newgate, but upon his death, its power was stolen by Marshall D. Teach.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/e/e3/Gura_Gura_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "グラグラの実",
@@ -761,7 +770,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The main strength of this fruit is that it allows the user to store various things inside pockets in their body. The objects stored inside can be much larger than the opening of the pocket, as they change size accordingly. It is stated that the user can have infinite pockets in their person, effectively giving them limitless storage capacity.",
+    "description": "The Poke Poke no Mi is a Paramecia-type Devil Fruit that allows the user to create pockets on their body. It was eaten by Blamenco.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/2/26/Poke_Poke_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ポケポケの実",
@@ -815,7 +824,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Deka Deka  no Mi is a Paramecia-type Devil Fruit that allows its user to drastically enlarge their body, making them a Gigantification Human (巨大化人間, Kyodai-ka Ningen?). It was eaten by Sanjuan Wolf.",
+    "description": "The Deka Deka  no Mi is a Paramecia-type Devil Fruit that drastically enlarges the user's body, making them a Gigantification Human (巨大化人間, Kyodai-ka Ningen?). It was eaten by Sanjuan Wolf.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/b/b4/Deka_Deka_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "デカデカの実",
@@ -878,6 +887,7 @@
       "Japanese Name": "ホビホビの実",
       "Official English Name": "Hobby-Hobby Fruit",
       "Meaning": "Hobby",
+      "Fruit Debut": "One Piece Magazine Special Feature: Laid-Back One Piece ~Laugh & Moff~ 019",
       "Usage Debut": "Chapter 701; Episode 630",
       "Type": "Paramecia",
       "Current User": "Sugar"
@@ -890,7 +900,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Buki Buki no Mi is a Paramecia type Devil Fruit that gives the user the ability to change their body parts into any weapon, which lets the user become a Full-Body Weapon Human (全身武器人間, Zenshin Buki Ningen?). It was eaten by Baby 5.",
+    "description": "The Buki Buki no Mi is a Paramecia type Devil Fruit that gives the user the ability to change their body parts into any weapon, which lets the user become a Full-Body Weapon Human (全身武器人間, Zenshin Buki Ningen?, English: \"Full-Body Weapon\"). It was eaten by Baby 5.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/3/3e/Buki_Buki_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ブキブキの実",
@@ -909,7 +919,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Guru Guru no Mi is a Paramecia-type Devil Fruit that allows the user to transform any part of their body or piece of worn clothing into propellers capable of rotation at high speed, becoming a Rotation Human (回転人間, Kaiten Ningen?). It was eaten by Buffalo.",
+    "description": "The Guru Guru no Mi is a Paramecia-type Devil Fruit that allows the user to transform any part of their body or piece of worn clothing into propellers capable of rotation at high speed, becoming a Rotation Human (回転人間, Kaiten Ningen?, Funimation: \"Fan Man\"). It was eaten by Buffalo.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/0/0a/Guru_Guru_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "グルグルの実",
@@ -927,7 +937,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Beta Beta no Mi is a Paramecia-type Devil Fruit that allows the user to create and control mucus, making the user a Mucus Human (粘液人間, Nen'eki Ningen?, VIZ: \"Mucus-Man\"). It was eaten by Trebol.",
+    "description": "The Beta Beta no Mi is a Paramecia-type Devil Fruit that allows the user to create and control mucus, making the user a Mucus Human (粘液人間, Nen'eki Ningen?, English: \"Mucus-Man\"). It was eaten by Trebol.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/d/d9/Beta_Beta_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ベタベタの実",
@@ -966,7 +976,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Bari Bari no Mi is a Paramecia-type Devil Fruit that allows the user to generate barriers, making them a Barrier Human (バリア人間, Baria Ningen?). It was previously eaten by Kurozumi Semimaru, and upon its reincarnation it was eaten by Bartolomeo.",
+    "description": "The Bari Bari no Mi is a Paramecia-type Devil Fruit that allows the user to generate barriers, making them a Barrier Human (バリア人間, Baria Ningen?, VIZ: \"Barrier-Man\"). It was eaten by Kurozumi Semimaru, and upon its reincarnation it was eaten by Bartolomeo.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/d/de/Bari_Bari_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "バリバリの実",
@@ -1000,6 +1010,7 @@
         "Sew-Sew Fruit (One Piece Official YouTube Channel)"
       ],
       "Meaning": "Sewing",
+      "Fruit Debut": "One Piece Magazine Special Feature: Laid-Back One Piece ~Laugh & Moff~ 019",
       "Usage Debut": "Chapter 711; Episode 641",
       "Type": "Paramecia",
       "Current User": "Leo"
@@ -1048,7 +1059,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Jake Jake no Mi is a Paramecia-type Devil Fruit that allows the user to become a jacket and be worn by others, which makes them a Jacket Human (ジャケット人間, Jaketto Ningen?). It was eaten by Kelly Funk.",
+    "description": "The Jake Jake no Mi is a Paramecia-type Devil Fruit that allows the user to become a jacket and be worn by others, which makes them a Jacket Human (ジャケット人間, Jaketto Ningen?, English: \"Jacket-Man\"). It was eaten by Kelly Funk.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/a/a1/Jake_Jake_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ジャケジャケの実",
@@ -1084,7 +1095,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Sui Sui no Mi is a Paramecia-type Devil Fruit that allows the user to swim in the ground or walls, making the user a Free-Swimming Human (遊泳自由人間, Yūei Jiyū Ningen?, Viz: Free Swimmer). It was eaten by Senor Pink.",
+    "description": "The Sui Sui no Mi is a Paramecia-type Devil Fruit that allows the user to swim in the ground or walls, making the user a Free-Swimming Human (遊泳自由人間, Yūei Jiyū Ningen?, Viz: Free Swimmer, Funimation: \"Free-Swimming Man). It was eaten by Senor Pink.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/9/9d/Sui_Sui_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "スイスイの実",
@@ -1105,7 +1116,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Ton Ton no Mi is a Paramecia-type Devil Fruit which allows the user to increase their weight, making them a Super Weight Human (超体重（スーパーウエイト）人間, Sūpā Weito Ningen?). It was eaten by the former Donquixote Family combatant Machvise.",
+    "description": "The Ton Ton no Mi is a Paramecia-type Devil Fruit which allows the user to increase their weight, making them a Super Weight Human (超体重（スーパーウエイト）人間, Sūpā Weito Ningen?, English: Super-Weight Man). It was eaten by the former Donquixote Family combatant Machvise.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/4/40/Ton_Ton_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "トントンの実",
@@ -1123,7 +1134,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Hira Hira no Mi is a Paramecia-type Devil Fruit that allows the user to make their body and any object they touch become flat and flexible, letting solid objects ripple, billow, and flutter like a piece of cloth or a flag. The user is described as a Flag Human (旗（フラッグ）人間, Furaggu Ningen?, VIZ: Flag-Man) due to the visual effect of these powers. It was eaten by Diamante.",
+    "description": "The Hira Hira no Mi is a Paramecia-type Devil Fruit that allows the user to make their body and any object they touch become flat and flexible, letting solid objects ripple, billow, and flutter like a piece of cloth or a flag. The user is described as a Flag Human (旗（フラッグ）人間, Furaggu Ningen?, English: Flag-Man) due to the visual effect of these powers. It was eaten by Diamante.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/5/5a/Hira_Hira_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ヒラヒラの実",
@@ -1144,7 +1155,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Ishi Ishi no Mi is a Paramecia-type Devil Fruit that allows the user to merge with and manipulate stone, making the user a Stone Assimilation Human (岩石同化人間, Ganseki Dōka Ningen?, VIZ: \"Stone-Assimilation Man\"). It was eaten by Pica.",
+    "description": "The Ishi Ishi no Mi is a Paramecia-type Devil Fruit that allows the user to merge with and manipulate stone, making the user a Stone Assimilation Human (岩石同化人間, Ganseki Dōka Ningen?, English: \"Stone-Assimilation Man\"). It was eaten by Pica.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/9/90/Ishi_Ishi_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "イシイシの実",
@@ -1162,7 +1173,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The fruit is shaped like the lower part of a gourd, having a very narrow top before widening out significantly. It notably possesses two colors, with its top half being dark-colored and the bottom being light-colored (the exact colors are currently unknown as the anime scene where the fruit was shown was in black and white). While the bottom half possesses normal Devil Fruit spirals, the top half possesses a more unusual fishhook-shaped pattern set. The fruit has a horizontal-shaped stem which curves in an upward spiral on the left side and a downward spiral on the right.",
+    "description": "The Fude Fude no Mi is a Paramecia-type Devil Fruit that allows the user to generate ink from their body and turn images created with that ink into three-dimensional, lifelike objects. It was eaten by Kurozumi Kanjuro, but with his death, it has returned to circulation.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/b/b4/Fude_Fude_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "フデフデの実",
@@ -1181,7 +1192,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Nagi Nagi no Mi is a Paramecia-class Devil Fruit that allows the user to create a soundproof field and to cancel all noises, making the user a Soundless Human (無音人間, Muon Ningen?, Funimation dub: \"Silent Man\"). It was eaten by Donquixote Rosinante, but with his death, the fruit has returned to circulation.",
+    "description": "The Nagi Nagi no Mi is a Paramecia-class Devil Fruit that allows the user to create a soundproof field and to cancel all noises, making the user a Soundless Human (無音人間, Muon Ningen?, English: \"Silent Man\"). It was eaten by Donquixote Rosinante, but with his death, the fruit has returned to circulation.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/3/37/Nagi_Nagi_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ナギナギの実",
@@ -1245,6 +1256,7 @@
       "Japanese Name": "ソルソルの実",
       "Official English Name": "Soul-Soul Fruit",
       "Meaning": "Soul",
+      "Fruit Debut": "One Piece Magazine Special Feature: Heroines 021",
       "Usage Debut": [
         "Chapter 651; Episode 571 (Charlotte Linlin)",
         "Chapter 867; Episode 837 (Carmel)"
@@ -1261,7 +1273,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The foremost strength of the fruit is that it allows the user to create multiple mirrors in their own vicinity with their own hands. These mirrors can be used as a shield against enemy attacks, absorbing them and reflecting them back at the attacker, turning their own power against them.",
+    "description": "The Mira Mira no Mi is a Paramecia-type Devil Fruit that allows the user to create mirrors which can reflect attacks or appearances, making the user a Mirror Human (鏡人間, Kagami Ningen?). It was eaten by Charlotte Brûlée.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/c/c3/Mira_Mira_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ミラミラの実",
@@ -1279,7 +1291,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "This fruit allows the user to create and control seemingly limitless amounts of candy, even being able to make it move as if it were a mechanical construct, like escalators and prostheses. The candy created by the user is edible.",
+    "description": "The Pero Pero no Mi is a Paramecia-type Devil Fruit that allows the user to create and manipulate candy at will, making the user a Candy Human (キャンディ人間, Kyandi Ningen?, VIZ: \"Candyman\"). It was eaten by Charlotte Perospero.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/7/77/Pero_Pero_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ペロペロの実",
@@ -1297,7 +1309,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Bisu Bisu no Mi is a Paramecia-type Devil Fruit that allows the user to generate and manipulate biscuits at will, making them a Biscuit Human (ビスケット人間, Bisuketto Ningen?, VIZ: \"Biscuitman\"). It was eaten by Charlotte Cracker.",
+    "description": "The Bisu Bisu no Mi is a Paramecia-type Devil Fruit that allows the user to generate and manipulate biscuits at will, making them a Biscuit Human (ビスケット人間, Bisuketto Ningen?, English: \"Biscuitman\"). It was eaten by Charlotte Cracker.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/8/8b/Bisu_Bisu_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ビスビスの実",
@@ -1315,7 +1327,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "This fruit allows the user to control seemingly limitless amounts of butter. Despite butter usually making objects slippery, the created butter has been shown to be quite sticky and adhesive when in semi-liquid form, capable of immobilizing an opponent by wrapping it around their hands or bodies.",
+    "description": "The Bata Bata no Mi is a Paramecia-type Devil Fruit which allows the user to create and control butter, making them a Butter Human (バター人間, Batā Ningen?, VIZ: \"Butterwoman\"). It was eaten by Charlotte Galette.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/6/61/Bata_Bata_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "バタバタの実",
@@ -1369,7 +1381,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "This fruit's main strength is the ability to extract liquid from both living creatures (the user included) and inanimate objects, with the user's hands. The user simply has to squeeze and twist the chosen target (akin to wringing out a soaked cloth) to extract liquid from them. Notably, she requires physical contact to squeeze them, posing a problem if her target is particularly fast. The wringing itself does not seem to cause any physical damage, no matter how severe, and actually seems to even bring a pleasurable sensation rather than a painful one. However, living beings that are wrung out this way still suffer from dangerous dehydration, and can be left as thoroughly shriveled pale husks.",
+    "description": "The Shibo Shibo no Mi is a Paramecia-type Devil Fruit that allows its user to drain liquid from both living and non-living things by wringing them, as well as absorb liquid into themselves and their weapons, making them a Dehydration Human (脱水人間, Dassui Ningen?, Viz: \"Evaporation Human\"). It was eaten by Charlotte Smoothie.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/d/d7/Shibo_Shibo_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "シボシボの実",
@@ -1393,6 +1405,7 @@
       "Japanese Name": "メモメモの実",
       "Official English Name": "Memo-Memo Fruit",
       "Meaning": "Memory",
+      "Fruit Debut": "One Piece Magazine Special Feature: Heroines 021",
       "Usage Debut": "Chapter 851; Episode 818",
       "Type": "Paramecia",
       "Current User": "Charlotte Pudding"
@@ -1405,7 +1418,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Mochi Mochi no Mi is a Special Paramecia-type Devil Fruit that allows the user to create, control, and transform into mochi. It was eaten by Charlotte Katakuri.",
+    "description": "The Mochi Mochi no Mi is a special Paramecia-type Devil Fruit that allows the user to create, control, and transform into mochi. It was eaten by Charlotte Katakuri.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/2/2c/Mochi_Mochi_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "モチモチの実",
@@ -1424,7 +1437,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Hoya Hoya no Mi is a Paramecia-type Devil Fruit that allows the user to summon a genie from their body, making the user a Lamp Human (ランプ人間, Ranpu Ningen?, Viz: \"Lampman\"). It was eaten by Charlotte Daifuku.",
+    "description": "The Hoya Hoya no Mi is a Paramecia-type Devil Fruit that allows the user to summon a genie from their body, making the user a Lamp Human (ランプ人間, Ranpu Ningen?, English: \"Lampman\"). It was eaten by Charlotte Daifuku.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/9/97/Hoya_Hoya_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ホヤホヤの実",
@@ -1478,7 +1491,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Gocha Gocha no Mi is a Paramecia-type Devil Fruit that allows the user to merge themselves with other people. It was eaten by Big Mom Pirates member Charlotte Newshi.",
+    "description": "The Gocha Gocha no Mi is a Paramecia-type Devil Fruit that allows the user to merge themselves with other people. It was eaten by Charlotte Newshi.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/4/47/Gocha_Gocha_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ゴチャゴチャの実",
@@ -1514,7 +1527,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Kobu Kobu no Mi is a Paramecia-type Devil Fruit that allows the user to encourage and rally other people to awaken their latent potential to fight. It was eaten by Belo Betty.",
+    "description": "The Kobu Kobu no Mi is a Paramecia-type Devil Fruit that allows the user to awaken the latent strength of others by encouraging them. It was eaten by Belo Betty.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/7/75/Kobu_Kobu_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "コブコブの実",
@@ -1550,7 +1563,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Toki Toki no Mi is a Paramecia-type Devil Fruit that allows the user to send themselves and others forward in time. It was eaten by Kozuki Toki, but with her death, the fruit has returned into circulation.",
+    "description": "The Toki Toki no Mi is a Paramecia-type Devil Fruit that allows the user to send themselves and others forward in time. It was eaten by Kouzuki Toki, but with her death, the fruit was returned into circulation.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/6/6b/Toki_Toki_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "トキトキの実",
@@ -1561,7 +1574,7 @@
       "Meaning": "Time",
       "Usage Debut": "Chapter 920; Episode 910",
       "Type": "Paramecia",
-      "Previous User": "Kozuki Toki"
+      "Previous User": "Kouzuki Toki"
     }
   },
   {
@@ -1610,8 +1623,8 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Wapu Wapu no Mi grants the power of teleportation (瞬間移動, shunkan idō?): the user can warp from place to place instantaneously, as well as teleport other people after touching them.",
-    "image": "https://static.wikia.nocookie.net/onepiece/images/5/5e/Wapu_Wapu_no_Mi.gif/revision/latest?cb=20240215015054.png",
+    "description": "The Wapu Wapu no Mi is a Paramecia-type Devil Fruit that allows the user to teleport themselves and others from place to place. It was eaten by Van Augur.",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/5/5e/Wapu_Wapu_no_Mi.gif",
     "Statistics": {
       "Japanese Name": "ワプワプの実",
       "Official English Name": "Warp-Warp Fruit",
@@ -1664,7 +1677,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "A user of the Shima Shima no Mi's power can assimilate themselves with the environment of any island, be it natural or artificial, and then manipulate said environment freely. For example, the user can similarly merge themselves with a mountainside or floors built from wood, as long as they are in contact with them.",
+    "description": "The Shima Shima no Mi is a Paramecia-type Devil Fruit that grants the ability to merge with an island's environment and manipulate it, making the user an Island Human (島人間, Shima Ningen?, VIZ: \"Island-Man\"). It was eaten by Avalo Pizarro.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/4/40/Shima_Shima_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "シマシマの実",
@@ -1688,7 +1701,7 @@
       "Japanese Name": "ガブガブの実",
       "Official English Name": "Glug-Glug Fruit",
       "Meaning": "Gulping down a drink",
-      "Usage Debut": "Chapter 1087",
+      "Usage Debut": "Chapter 1087; Episode 1121",
       "Type": "Paramecia",
       "Current User": "Vasco Shot"
     }
@@ -1700,7 +1713,7 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Muchi Muchi no Mi is a Paramecia-type Devil Fruit that allows the user to use whips to command anything they hit, turning the user into a Training Human (調教人間, Chōkyō Ningen?, VIZ: \"Discipline-Woman\"). It was eaten by Kujaku.",
+    "description": "The Muchi Muchi no Mi is a Paramecia-type Devil Fruit that allows the user to use whips to command anything they hit, turning the user into a Training Human (調教人間, Chōkyō Ningen?, English adaptations: \"Discipline-Woman\"). It was eaten by Kujaku.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/0/0f/Muchi_Muchi_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ムチムチの実",
@@ -1718,20 +1731,92 @@
     "types": [
       "Paramecia"
     ],
-    "description": "The Nori Nori no Mi is a Paramecia-type Devil Fruit that allows the user to control anything they ride, turning them into a Driving Human (ドライブ人間, Doraibu Ningen?, VIZ: \"Driver\"). It was eaten by Bluegrass.",
+    "description": "The Nori Nori no Mi is a Paramecia-type Devil Fruit that allows the user to control anything they ride, turning them into a Driving Human (ドライブ人間, Doraibu Ningen?, VIZ: \"Pilot-woman\"). It was eaten by Bluegrass.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/6/68/Nori_Nori_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ノリノリの実",
       "Official English Name": "Ride-Ride Fruit",
       "Meaning": "Ride",
-      "Usage Debut": "Chapter 1094",
+      "Usage Debut": "Chapter 1094; Episode 1128",
       "Type": "Paramecia",
       "Current User": "Bluegrass"
     }
   },
   {
-    "name": "Ushi Ushi no Mi, Model: Bison",
+    "name": "Tsutsu Tsutsu no Mi",
     "id": "90",
+    "href": "/wiki/Tsutsu_Tsutsu_no_Mi",
+    "types": [
+      "Paramecia"
+    ],
+    "description": "The Tsutsu Tsutsu no Mi is a Paramecia-type Devil Fruit that allows the user to transform their head into a cannon, turning them into a Cannon Human (大砲人間, Taihō Ningen?, VIZ: \"Cannon-Man\"). It was eaten by Urban.",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/5/5a/Tsutsu_Tsutsu_no_Mi_Infobox.png",
+    "Statistics": {
+      "Japanese Name": "ツツツツの実",
+      "Official English Name": "Barrel-Barrel Fruit",
+      "Meaning": "Gun barrel",
+      "Usage Debut": "Chapter 1095; Episode 1129",
+      "Type": "Paramecia",
+      "Current User": "Urban"
+    }
+  },
+  {
+    "name": "Iku Iku no Mi",
+    "id": "91",
+    "href": "/wiki/Iku_Iku_no_Mi",
+    "types": [
+      "Paramecia"
+    ],
+    "description": "The Iku Iku no Mi is a Paramecia-type Devil Fruit that allows the user to make inanimate objects in their care grow larger as though they were living organisms. It was eaten by Biblo, making him a Nurturing Owl (育成フクロウ, Ikusei Fukurō?, VIZ: \"Growth-Owl\").",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/a/ad/Iku_Iku_no_Mi_Infobox.png",
+    "Statistics": {
+      "Japanese Name": "イクイクの実",
+      "Official English Name": "Grow-Grow Fruit",
+      "Meaning": "Raise Up",
+      "Usage Debut": "Chapter 1134; Episode 1164",
+      "Type": "Paramecia",
+      "Current User": "Biblo"
+    }
+  },
+  {
+    "name": "Aro Aro no Mi",
+    "id": "92",
+    "href": "/wiki/Aro_Aro_no_Mi",
+    "types": [
+      "Paramecia"
+    ],
+    "description": "The Aro Aro no Mi is a Paramecia-type Devil Fruit that grants the user the ability to generate and control tangible vectorial arrows capable of manipulating motion and its properties, making them an Arrow Human (矢印人間, Yajirushi Ningen?, VIZ: \"Arrow-Woman\"). It was eaten by Manmayer Gunko.",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/3/32/Aro_Aro_no_Mi_Infobox.png",
+    "Statistics": {
+      "Japanese Name": "アロアロの実",
+      "Official English Name": "Arrow-Arrow Fruit",
+      "Meaning": "Arrow",
+      "Usage Debut": "Chapter 1135; Episode 1165",
+      "Type": "Paramecia",
+      "Current User": "Manmayer Gunko"
+    }
+  },
+  {
+    "name": "Iba Iba no Mi",
+    "id": "93",
+    "href": "/wiki/Iba_Iba_no_Mi",
+    "types": [
+      "Paramecia"
+    ],
+    "description": "The Iba Iba no Mi is a Paramecia-type Devil Fruit that grants the power to create and manipulate thorns and thorn-covered vines, making the user a Thorn Human (荊（イバラ）人間, Ibara Ningen?, VIZ: \"Thorn-Man\"). It was eaten by Shepherd Sommers.",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/c/c2/Iba_Iba_no_Mi_Infobox.png",
+    "Statistics": {
+      "Japanese Name": "イバイバの実",
+      "Official English Name": "Thorn-Thorn Fruit",
+      "Meaning": "Thorn",
+      "Usage Debut": "Chapter 1143; Episode 1173",
+      "Type": "Paramecia",
+      "Current User": "Shepherd Sommers"
+    }
+  },
+  {
+    "name": "Ushi Ushi no Mi, Model: Bison",
+    "id": "94",
     "href": "/wiki/Ushi_Ushi_no_Mi,_Model:_Bison",
     "types": [
       "Standard Zoan"
@@ -1744,7 +1829,8 @@
       "Official English Name": [
         "Ox-Ox Fruit (4Kids);",
         "Ox-Ox Fruit, Bison Model (Viz);",
-        "Ox-Ox Fruit, Bison Form (Funimation)"
+        "Ox-Ox Fruit, Bison Form (Funimation dub);",
+        "Ox-Ox Fruit Model Bison (Funimation subs)"
       ],
       "Meaning": "Cow",
       "Fruit Debut": "Chapter 1070; Episode 1101; One Piece Magazine Vol.12",
@@ -1755,12 +1841,12 @@
   },
   {
     "name": "Hito Hito no Mi",
-    "id": "91",
+    "id": "95",
     "href": "/wiki/Hito_Hito_no_Mi",
     "types": [
       "Standard Zoan"
     ],
-    "description": "The Hito Hito no Mi is a Zoan-type Devil Fruit that allows its user to transform into a human hybrid or a human at will. It was eaten by the reindeer Tony Tony Chopper, turning him into a Human Reindeer (人間トナカイ, Ningen Tonakai?).",
+    "description": "The Hito Hito no Mi is a Zoan-type Devil Fruit that allows its user to transform into a human or a half-human hybrid at will. It was eaten by the reindeer Tony Tony Chopper, turning him into a Human Reindeer (人間トナカイ, Ningen Tonakai?).",
     "image": "https://static.wikia.nocookie.net/onepiece/images/3/38/Hito_Hito_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ヒトヒトの実",
@@ -1774,12 +1860,12 @@
   },
   {
     "name": "Tori Tori no Mi, Model: Falcon",
-    "id": "92",
+    "id": "96",
     "href": "/wiki/Tori_Tori_no_Mi,_Model:_Falcon",
     "types": [
       "Standard Zoan"
     ],
-    "description": "The Tori Tori no Mi, Model: Falcon is a Zoan-type Devil Fruit that allows its user to transform into a falcon hybrid and a full falcon at will. It was eaten by Pell, and according to him, it is one of the only five types of flying powers ever discovered.",
+    "description": "The Tori Tori no Mi, Model: Falcon is a Zoan-type Devil Fruit that allows its user to transform into a falcon hybrid and a full falcon at will. It was eaten by Pell.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/e/ea/Tori_Tori_no_Mi%2C_Model_Falcon_Beast_Form.png",
     "Statistics": {
       "Japanese Name": "トリトリの実 モデル “隼（ファルコン）”",
@@ -1797,7 +1883,7 @@
   },
   {
     "name": "Inu Inu no Mi, Model: Dachshund",
-    "id": "93",
+    "id": "97",
     "href": "/wiki/Inu_Inu_no_Mi,_Model:_Dachshund",
     "types": [
       "Standard Zoan"
@@ -1810,7 +1896,8 @@
       "Official English Name": [
         "Mutt-Mutt Fruit, Dachshund Type (Viz);",
         "Mutt-Mutt Fruit (4Kids);",
-        "Dog-Dog Fruit, Model: Dachshund (Funimation)"
+        "Mutt-Mutt Fruit Dachshund Variety (Funimation dub);",
+        "Mutt-Mutt Fruit Dachshund Model (Funimation subs)"
       ],
       "Meaning": "Dog",
       "Usage Debut": "Chapter 184; Episode 113",
@@ -1820,12 +1907,12 @@
   },
   {
     "name": "Mogu Mogu no Mi",
-    "id": "94",
+    "id": "98",
     "href": "/wiki/Mogu_Mogu_no_Mi",
     "types": [
       "Standard Zoan"
     ],
-    "description": "The Mogu Mogu no Mi is a Zoan-type Devil Fruit that allows its user to transform into a mole hybrid and a full mole at will, making the user a Mole Human (モグラ人間, Mogura Ningen?). It was eaten by Drophy, better known by her Baroque Works alias Miss Merry Christmas.",
+    "description": "The Mogu Mogu no Mi is a Zoan-type Devil Fruit that allows its user to transform into a mole hybrid and a full mole at will, making the user a Mole Human (モグラ人間, Mogura Ningen?, English: \"Mole Woman\"). It was eaten by Drophy, better known by her Baroque Works alias Miss Merry Christmas.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/9/95/Mogu_Mogu_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "モグモグの実",
@@ -1841,7 +1928,7 @@
   },
   {
     "name": "Inu Inu no Mi, Model: Jackal",
-    "id": "95",
+    "id": "99",
     "href": "/wiki/Inu_Inu_no_Mi,_Model:_Jackal",
     "types": [
       "Standard Zoan"
@@ -1853,8 +1940,9 @@
       "Romanized Name": "Inu Inu no Mi, Moderu: Jakkaru",
       "Official English Name": [
         "Dog-Dog Fruit, Model: Jackal (Funimation);",
-        "Mutt-Mutt Fruit: Jackal Model (Viz);",
-        "Mutt-Mutt Fruit: Jackal Strike (4Kids)"
+        "Mutt-Mutt Fruit: Jackal Model (VIZ);",
+        "Mutt-Mutt Fruit: Jackal Strike (4Kids)",
+        "Inu Inu no Mi, Model Jackal (BStation)"
       ],
       "Meaning": "Dog",
       "Usage Debut": "Chapter 196; Episode 120",
@@ -1864,7 +1952,7 @@
   },
   {
     "name": "Uma Uma no Mi",
-    "id": "96",
+    "id": "100",
     "href": "/wiki/Uma_Uma_no_Mi",
     "types": [
       "Standard Zoan"
@@ -1882,12 +1970,12 @@
   },
   {
     "name": "Neko Neko no Mi, Model: Leopard",
-    "id": "97",
+    "id": "101",
     "href": "/wiki/Neko_Neko_no_Mi,_Model:_Leopard",
     "types": [
       "Standard Zoan"
     ],
-    "description": "The Neko Neko no Mi, Model: Leopard is a Zoan-type Devil Fruit that allows its user to transform into a leopard hybrid and a full leopard at will, making the user a Leopard Human (ヒョウ人間, Hyō Ningen?). It was eaten by Rob Lucci.",
+    "description": "The Neko Neko no Mi, Model: Leopard is a Zoan-type Devil Fruit that allows its user to transform into a leopard hybrid and a full leopard at will, making the user a Leopard Human (ヒョウ人間, Hyō Ningen?, VIZ: \"Leopard-Man\", Funimation: \"Human Leopard\"). It was eaten by Rob Lucci.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/9/98/Neko_Neko_no_Mi%2C_Model_Leopard_Infobox.png",
     "Statistics": {
       "Japanese Name": "ネコネコの実 モデル“豹（レオパルド）”",
@@ -1905,7 +1993,7 @@
   },
   {
     "name": "Zou Zou no Mi",
-    "id": "98",
+    "id": "102",
     "href": "/wiki/Zou_Zou_no_Mi",
     "types": [
       "Standard Zoan"
@@ -1915,7 +2003,7 @@
     "Statistics": {
       "Japanese Name": "ゾウゾウの実",
       "Romanized Name": "Zō Zō no Mi",
-      "Official English Name": "Eleph-Eleph Fruit (Viz); Elephant-Elephant Fruit (Funimation, Viz); Eleph-Eleph Fruit (ONE PIECE Official Youtube Channel)",
+      "Official English Name": "Eleph-Eleph Fruit (Viz, ONE PIECE Official Youtube Channel); Elephant-Elephant Fruit (Funimation, Viz)",
       "Meaning": "Elephant",
       "Usage Debut": "Chapter 400; Episode 285",
       "Type": "Zoan",
@@ -1924,31 +2012,34 @@
   },
   {
     "name": "Inu Inu no Mi, Model: Wolf",
-    "id": "99",
+    "id": "103",
     "href": "/wiki/Inu_Inu_no_Mi,_Model:_Wolf",
     "types": [
       "Standard Zoan"
     ],
-    "description": "The Inu Inu no Mi, Model: Wolf is a Zoan-type Devil Fruit that allows its user to transform into a wolf hybrid (which almost resembles a werewolf) and a full wolf at will, making the user a Wolf Human (狼人間, Ōkami Ningen?). It was eaten by Jabra.",
+    "description": "The Inu Inu no Mi, Model: Wolf is a Zoan-type Devil Fruit that allows its user to transform into a wolf hybrid (which almost resembles a werewolf) and a full wolf at will, making the user a Wolf Human (狼人間, Ōkami Ningen?, English: \"Wolf Man\"). It was eaten by Jabra.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/e/e1/Full-Beast_Form_of_Jabra%27s_fruit.png",
     "Statistics": {
       "Japanese Name": "イヌイヌの実 モデル「狼（ウルフ）」",
       "Romanized Name": "Inu Inu no Mi, Moderu: Urufu",
-      "Official English Name": "Mutt-Mutt Fruit Wolf Model (Viz) Dog-Dog Fruit Model Wolf (Funimation)",
+      "Official English Name": "Mutt-Mutt Fruit Wolf Model (VIZ), Dog-Dog Fruit Model Wolf (Funimation)",
       "Meaning": "Dog",
-      "Usage Debut": "Chapter 401; Episode 286",
+      "Usage Debut": [
+        "Chapter 379; Episode 266 (silhouette)",
+        "Chapter 401; Episode 286"
+      ],
       "Type": "Zoan",
       "Current User": "Jabra"
     }
   },
   {
     "name": "Ushi Ushi no Mi, Model: Giraffe",
-    "id": "100",
+    "id": "104",
     "href": "/wiki/Ushi_Ushi_no_Mi,_Model:_Giraffe",
     "types": [
       "Standard Zoan"
     ],
-    "description": "The Ushi Ushi no Mi, Model: Giraffe is a Zoan-type Devil Fruit that allows its user to transform into a giraffe hybrid and a full giraffe at will, making the user a Giraffe Human (キリン人間, Kirin Ningen?). It was eaten by Kaku, who received it from Spandam. In One Piece episode A, an unknown New World pirate used this fruit, before he was defeated by Portgas D. Ace and finished off by Marshall D. Teach.",
+    "description": "The Ushi Ushi no Mi, Model: Giraffe is a Zoan-type Devil Fruit that allows its user to transform into a giraffe hybrid and a full giraffe at will, making the user a Giraffe Human (キリン人間, Kirin Ningen?, English: \"Giraffe Man\"). It was eaten by Kaku, who received it from Spandam. In One Piece episode A, an unknown New World pirate used this fruit, before he was defeated by Portgas D. Ace and finished off by Marshall D. Teach.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/8/8c/Ushi_Ushi_no_Mi%2C_Model_Giraffe_Infobox.png",
     "Statistics": {
       "Japanese Name": "ウシウシの実 モデル“麒麟（ジラフ）”",
@@ -1957,20 +2048,20 @@
         "Ox-Ox Fruit, Model: Giraffe (Funimation);",
         "Ox-Ox Fruit Giraffe Model (VIZ)"
       ],
-      "Meaning": "Cow, Qilin",
+      "Meaning": "Cow, Giraffe",
       "Fruit Debut": "Chapter 379; Episode 266",
       "Usage Debut": [
         "Chapter 401; Episode 286 (Kaku)",
-        "episode A Chapter 3 (New World pirate) (Non-Canon)≠"
+        "episode A Chapter 3 (New World pirate) (Non-Canon) ≠"
       ],
       "Type": "Zoan",
-      "Previous User": "Unnamed New World pirate (Non-Canon)≠",
+      "Previous User": "Unnamed New World pirate (Non-Canon) ≠",
       "Current User": "Kaku"
     }
   },
   {
     "name": "Hebi Hebi no Mi, Model: King Cobra",
-    "id": "101",
+    "id": "105",
     "href": "/wiki/Hebi_Hebi_no_Mi,_Model:_King_Cobra",
     "types": [
       "Standard Zoan"
@@ -1982,7 +2073,7 @@
       "Romanized Name": "Hebi Hebi no Mi Moderu Kingukobura",
       "Official English Name": [
         "Snake-Snake Fruit King Cobra Model (Viz);",
-        "Snake-Snake Fruit: Model King Cobra (FUNimation)"
+        "Snake-Snake Fruit, Model: King Cobra (FUNimation)"
       ],
       "Meaning": "Snake",
       "Usage Debut": "Chapter 518; Episode 412",
@@ -1992,7 +2083,7 @@
   },
   {
     "name": "Hebi Hebi no Mi, Model: Anaconda",
-    "id": "102",
+    "id": "106",
     "href": "/wiki/Hebi_Hebi_no_Mi,_Model:_Anaconda",
     "types": [
       "Standard Zoan"
@@ -2004,7 +2095,7 @@
       "Romanized Name": "Hebi Hebi no Mi, Moderu: Anakonda",
       "Official English Name": [
         "Snake-Snake Fruit Anaconda Model (Viz);",
-        "Snake-Snake Fruit: Model Anaconda (FUNimation)"
+        "Snake-Snake Fruit, Model: Anaconda (FUNimation)"
       ],
       "Meaning": "Snake",
       "Usage Debut": "Chapter 518; Episode 412",
@@ -2014,12 +2105,12 @@
   },
   {
     "name": "Kame Kame no Mi",
-    "id": "103",
+    "id": "107",
     "href": "/wiki/Kame_Kame_no_Mi",
     "types": [
       "Standard Zoan"
     ],
-    "description": "The primary ability of this fruit grants is the ability to transform into a turtle at will. This turtle has a nearly-impenetrable protective shell (hard as diamond, according to Pekoms), being able to protect against bullets and collapsing buildings.",
+    "description": "The Kame Kame no Mi is a Zoan-type Devil Fruit that allows the user to become a turtle hybrid and full turtle at will. It was eaten by Pekoms. Its powers were first revealed in the Fish-Man Island Arc, but the name of the fruit was not given until the Zou Arc.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/7/74/Kame_Kame_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "カメカメの実",
@@ -2032,12 +2123,12 @@
   },
   {
     "name": "Sara Sara no Mi, Model: Axolotl",
-    "id": "104",
+    "id": "108",
     "href": "/wiki/Sara_Sara_no_Mi,_Model:_Axolotl",
     "types": [
       "Standard Zoan"
     ],
-    "description": "Following the death of Smiley, the Sara Sara no Mi, Model: Axolotl has taken the form of an apple, as Smiley was near a bag of apples when it was killed. It is a relatively-small, indigo round fruit with a swirl pattern. It also has a curly stem, which curled when the apple was transformed.",
+    "description": "The Sara Sara no Mi, Model: Axolotl is a Zoan-type Devil Fruit that allows its user to turn into an axolotl hybrid and a full axolotl at will. It was \"eaten\" by Smiley, but with its death, the fruit has returned into circulation.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/d/db/Sara_Sara_no_Mi%2C_Model_Axolotl_Infobox.png",
     "Statistics": {
       "Japanese Name": "サラサラの実 モデル\"アホロートル\"",
@@ -2052,7 +2143,7 @@
   },
   {
     "name": "Mushi Mushi no Mi, Model: Kabutomushi",
-    "id": "105",
+    "id": "109",
     "href": "/wiki/Mushi_Mushi_no_Mi,_Model:_Kabutomushi",
     "types": [
       "Standard Zoan"
@@ -2071,7 +2162,7 @@
   },
   {
     "name": "Mushi Mushi no Mi, Model: Suzumebachi",
-    "id": "106",
+    "id": "110",
     "href": "/wiki/Mushi_Mushi_no_Mi,_Model:_Suzumebachi",
     "types": [
       "Standard Zoan"
@@ -2090,7 +2181,7 @@
   },
   {
     "name": "Tama Tama no Mi",
-    "id": "107",
+    "id": "111",
     "href": "/wiki/Tama_Tama_no_Mi",
     "types": [
       "Standard Zoan"
@@ -2101,14 +2192,17 @@
       "Japanese Name": "タマタマの実",
       "Official English Name": "Egg-Egg Fruit",
       "Meaning": "Egg",
-      "Usage Debut": "Chapter 850; Episode 816",
+      "Usage Debut": [
+        "Chapter 651; Episode 570 (egg form)",
+        "Chapter 850; Episode 816 (power)"
+      ],
       "Type": "Zoan",
       "Current User": "Tamago"
     }
   },
   {
     "name": "Tori Tori no Mi, Model: Albatross",
-    "id": "108",
+    "id": "112",
     "href": "/wiki/Tori_Tori_no_Mi,_Model:_Albatross",
     "types": [
       "Standard Zoan"
@@ -2119,8 +2213,8 @@
       "Japanese Name": "トリトリの実 モデル“アルバトロス”",
       "Romanized Name": "Tori Tori no Mi Moderu Arubatorosu",
       "Official English Name": [
-        "Tweet-Tweet Fruit, Albatross Model (Crunchyroll subs)",
-        "Bird-Bird Fruit, Model: Albatross (One Piece Official YouTube Channel)"
+        "Bird-Bird Fruit, Model: Albatross",
+        "Tweet-Tweet Fruit, Albatross Model (Crunchyroll subs)"
       ],
       "Meaning": "Bird, Albatross",
       "Usage Debut": "Chapter 860; Episode 830",
@@ -2130,7 +2224,7 @@
   },
   {
     "name": "Inu Inu no Mi, Model: Tanuki",
-    "id": "109",
+    "id": "113",
     "href": "/wiki/Inu_Inu_no_Mi,_Model:_Tanuki",
     "types": [
       "Standard Zoan"
@@ -2148,8 +2242,63 @@
     }
   },
   {
+    "name": "Batto Batto no Mi",
+    "id": "114",
+    "href": "/wiki/Batto_Batto_no_Mi",
+    "types": [
+      "Standard Zoan"
+    ],
+    "description": "The Batto Batto no Mi is a Zoan-type Devil Fruit that allows its user to transform into a bat hybrid and a full bat at will. It was eaten by Stussy.",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/d/db/Batto_Batto_no_Mi_Infobox.png",
+    "Statistics": {
+      "Japanese Name": "バットバットの実",
+      "Official English Name": "Bat-Bat Fruit",
+      "Meaning": "Bat",
+      "Usage Debut": "Chapter 1072; Episode 1104",
+      "Type": "Zoan",
+      "Current User": "Stussy"
+    }
+  },
+  {
+    "name": "Rako Rako no Mi",
+    "id": "115",
+    "href": "/wiki/Rako_Rako_no_Mi",
+    "types": [
+      "Standard Zoan"
+    ],
+    "description": "The Rako Rako no Mi is a Zoan-type Devil Fruit that allows its user to transform into a sea otter hybrid and a full sea otter at will, making the user a Sea Otter Human (ラッコ人間, Rakko Ningen?, VIZ: \"Otter-Man\"). It was eaten by Pomsky.",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/3/3e/Rako_Rako_no_Mi_Infobox.png",
+    "Statistics": {
+      "Japanese Name": "ラコラコの実",
+      "Official English Name": "Ott-Ott Fruit",
+      "Meaning": "Sea Otter",
+      "Usage Debut": "Chapter 1094; Episode 1128",
+      "Type": "Zoan",
+      "Current User": "Pomsky"
+    }
+  },
+  {
+    "name": "Inu Inu no Mi, Model: Hound",
+    "id": "116",
+    "href": "/wiki/Inu_Inu_no_Mi,_Model:_Hound",
+    "types": [
+      "Standard Zoan"
+    ],
+    "description": "The Inu Inu no Mi, Model: Hound is a Zoan-type Devil Fruit that allows its user to transform into a hound hybrid and a full hound at will. It was eaten by Hound.",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/d/d5/NoPicAvailable.png",
+    "Statistics": {
+      "Japanese Name": "イヌイヌの実 モデル 猟犬（ハウンド）",
+      "Romanized Name": "Inu Inu no Mi Moderu Haundo",
+      "Official English Name": "Dog-Dog Fruit, Model: Hound",
+      "Meaning": "Dog, Hound",
+      "Usage Debut": "SBS Volume 110 (mentioned)",
+      "Type": "Zoan",
+      "Current User": "Hound"
+    }
+  },
+  {
     "name": "Tori Tori no Mi, Model: Eagle",
-    "id": "110",
+    "id": "117",
     "href": "/wiki/Tori_Tori_no_Mi,_Model:_Eagle",
     "types": [
       "Standard Zoan"
@@ -2159,6 +2308,7 @@
     "Statistics": {
       "Japanese Name": "トリトリの実 モデル\"鷲（イーグル）\"",
       "Romanized Name": "Tori Tori no Mi: Moderu \"Īguru\"",
+      "Official English Name": "Tori Tori Fruit Model Eagle (BStation)",
       "Meaning": "Bird",
       "Usage Debut": "Movie 11",
       "Type": "Zoan",
@@ -2167,7 +2317,7 @@
   },
   {
     "name": "Ryu Ryu no Mi, Model: Allosaurus",
-    "id": "111",
+    "id": "118",
     "href": "/wiki/Ryu_Ryu_no_Mi,_Model:_Allosaurus",
     "types": [
       "Ancient Zoan"
@@ -2186,7 +2336,7 @@
   },
   {
     "name": "Zou Zou no Mi, Model: Mammoth",
-    "id": "112",
+    "id": "119",
     "href": "/wiki/Zou_Zou_no_Mi,_Model:_Mammoth",
     "types": [
       "Ancient Zoan"
@@ -2205,12 +2355,12 @@
   },
   {
     "name": "Ryu Ryu no Mi, Model: Spinosaurus",
-    "id": "113",
+    "id": "120",
     "href": "/wiki/Ryu_Ryu_no_Mi,_Model:_Spinosaurus",
     "types": [
       "Ancient Zoan"
     ],
-    "description": "The Ryu Ryu no Mi, Model: Spinosaurus is an Ancient Zoan-type Devil Fruit that allows the user to transform into a spinosaurus hybrid and a full spinosaurus at will. It was eaten by Page One.",
+    "description": "The Ryu Ryu no Mi, Model: Spinosaurus is an Ancient Zoan-type Devil Fruit that allows the user to transform into a Spinosaurus hybrid and a full Spinosaurus at will. It was eaten by Page One.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/9/92/Ryu_Ryu_no_Mi%2C_Model_Spinosaurus_Beast_Form.png",
     "Statistics": {
       "Japanese Name": "リュウリュウの実 モデル スピノサウルス",
@@ -2224,7 +2374,7 @@
   },
   {
     "name": "Ryu Ryu no Mi, Model: Pteranodon",
-    "id": "114",
+    "id": "121",
     "href": "/wiki/Ryu_Ryu_no_Mi,_Model:_Pteranodon",
     "types": [
       "Ancient Zoan"
@@ -2243,7 +2393,7 @@
   },
   {
     "name": "Ryu Ryu no Mi, Model: Brachiosaurus",
-    "id": "115",
+    "id": "122",
     "href": "/wiki/Ryu_Ryu_no_Mi,_Model:_Brachiosaurus",
     "types": [
       "Ancient Zoan"
@@ -2262,7 +2412,7 @@
   },
   {
     "name": "Ryu Ryu no Mi, Model: Pachycephalosaurus",
-    "id": "116",
+    "id": "123",
     "href": "/wiki/Ryu_Ryu_no_Mi,_Model:_Pachycephalosaurus",
     "types": [
       "Ancient Zoan"
@@ -2281,7 +2431,7 @@
   },
   {
     "name": "Ryu Ryu no Mi, Model: Triceratops",
-    "id": "117",
+    "id": "124",
     "href": "/wiki/Ryu_Ryu_no_Mi,_Model:_Triceratops",
     "types": [
       "Ancient Zoan"
@@ -2300,7 +2450,7 @@
   },
   {
     "name": "Kumo Kumo no Mi, Model: Rosamygale Grauvogeli",
-    "id": "118",
+    "id": "125",
     "href": "/wiki/Kumo_Kumo_no_Mi,_Model:_Rosamygale_Grauvogeli",
     "types": [
       "Ancient Zoan"
@@ -2319,7 +2469,7 @@
   },
   {
     "name": "Neko Neko no Mi, Model: Saber Tiger",
-    "id": "119",
+    "id": "126",
     "href": "/wiki/Neko_Neko_no_Mi,_Model:_Saber_Tiger",
     "types": [
       "Ancient Zoan"
@@ -2338,29 +2488,30 @@
   },
   {
     "name": "Tori Tori no Mi, Model: Phoenix",
-    "id": "121",
+    "id": "128",
     "href": "/wiki/Tori_Tori_no_Mi,_Model:_Phoenix",
     "types": [
       "Mythical Zoan"
     ],
-    "description": "The Tori Tori no Mi, Model: Phoenix is a Mythical Zoan-type Devil Fruit which bestows the power to transform into a phoenix (and phoenix hybrid) at will. It was eaten by Marco.",
-    "image": "https://static.wikia.nocookie.net/onepiece/images/1/1f/Tori_Tori_no_Mi%2C_Model_Phoenix_Beast_Form.png",
+    "description": "The Tori Tori no Mi, Model: Phoenix is a Mythical Zoan-type Devil Fruit that grants the power to transform into a phoenix and half-phoenix hybrid at will, as well as self-regenerate (and heal others) using blue phoenix flames. The fruit was eaten by Polo Marco.",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/5/51/Tori_Tori_no_Mi%2C_Model_Phoenix_Infobox.png",
     "Statistics": {
-      "Japanese Name": "トリトリの実 モデル \"不死鳥（フェニックス）\"",
-      "Romanized Name": "Tori Tori no Mi Moderu \"Fenikkusu\"",
+      "Japanese Name": "トリトリの実 モデル 不死鳥（フェニックス）",
+      "Romanized Name": "Tori Tori no Mi Moderu Fenikkusu",
       "Official English Name": [
         "Tweet-Tweet Fruit, Phoenix Model (Crunchyroll subs)",
-        "Bird-Bird Fruit, Model: Phoenix (One Piece Official YouTube Channel)"
+        "Bird-Bird Fruit, Model: Phoenix (Crunchyroll dub, OP Official YouTube Channel)"
       ],
-      "Meaning": "Bird; Phoenix",
+      "Meaning": "Bird; Phoenix (Immortal Bird)",
+      "Fruit Debut": "One Piece Magazine Special Feature: Weekly Shonen Jump and One Piece 020",
       "Usage Debut": "Chapter 553; Episode 463",
       "Type": "Mythical Zoan",
-      "Current User": "Marco"
+      "Current User": "Polo Marco"
     }
   },
   {
     "name": "Hito Hito no Mi, Model: Daibutsu",
-    "id": "122",
+    "id": "129",
     "href": "/wiki/Hito_Hito_no_Mi,_Model:_Daibutsu",
     "types": [
       "Mythical Zoan"
@@ -2379,12 +2530,12 @@
   },
   {
     "name": "Uo Uo no Mi, Model: Seiryu",
-    "id": "123",
+    "id": "130",
     "href": "/wiki/Uo_Uo_no_Mi,_Model:_Seiryu",
     "types": [
       "Mythical Zoan"
     ],
-    "description": "The Uo Uo no Mi, Model: Seiryu is a Mythical Zoan-type Devil Fruit that allows its user to transform into a hybrid and full Azure Dragon at will. Described as the \"strongest class of Devil Fruit\", it was once a World Noble treasure before being eaten by Kaidou, after Big Mom had stolen it during the God Valley Incident 38 years ago.",
+    "description": "The Uo Uo no Mi, Model: Seiryu is a Mythical Zoan-type Devil Fruit that allows its user to transform into a hybrid and full Azure Dragon at will. Belonging to the \"strongest class of Devil Fruit\", it was once a World Noble treasure before it was stolen by Charlotte Linlin and eaten by Kaidou during the God Valley Incident 38 years ago.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/f/f9/Uo_Uo_no_Mi%2C_Model_Seiryu_Infobox.png",
     "Statistics": {
       "Japanese Name": "ウオウオの実 モデル \"青龍\"",
@@ -2399,13 +2550,13 @@
       "Type": "Mythical Zoan",
       "Current User": [
         "Kaidou (Natural)",
-        "Kozuki Momonosuke (Artificial)"
+        "Kouzuki Momonosuke (Artificial)"
       ]
     }
   },
   {
     "name": "Inu Inu no Mi, Model: Kyubi no Kitsune",
-    "id": "124",
+    "id": "131",
     "href": "/wiki/Inu_Inu_no_Mi,_Model:_Kyubi_no_Kitsune",
     "types": [
       "Mythical Zoan"
@@ -2424,12 +2575,12 @@
   },
   {
     "name": "Hebi Hebi no Mi, Model: Yamata no Orochi",
-    "id": "125",
+    "id": "132",
     "href": "/wiki/Hebi_Hebi_no_Mi,_Model:_Yamata_no_Orochi",
     "types": [
       "Mythical Zoan"
     ],
-    "description": "The Hebi Hebi no Mi, Model: Yamata no Orochi is a Mythical Zoan-type Devil Fruit that allows the user to transform into a hybrid and full version of the Yamata no Orochi, an eight-headed snake or dragon in Japanese mythology. It was eaten by Kurozumi Orochi, but with his death, the fruit has returned to circulation.",
+    "description": "The Hebi Hebi no Mi, Model: Yamata no Orochi is a Mythical Zoan-type Devil Fruit that allows the user to transform into a hybrid and full version of the Yamata no Orochi, an eight-headed snake or dragon in Japanese mythology. It was eaten by Kurozumi Orochi, but with his death, the fruit was returned to circulation.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/3/3e/Hebi_Hebi_no_Mi%2C_Model_Yamata_no_Orochi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ヘビヘビの実 モデル 八岐大蛇",
@@ -2444,7 +2595,7 @@
   },
   {
     "name": "Hito Hito no Mi, Model: Onyudo",
-    "id": "126",
+    "id": "133",
     "href": "/wiki/Hito_Hito_no_Mi,_Model:_Onyudo",
     "types": [
       "Mythical Zoan"
@@ -2463,7 +2614,7 @@
   },
   {
     "name": "Inu Inu no Mi, Model: Okuchi no Makami",
-    "id": "127",
+    "id": "134",
     "href": "/wiki/Inu_Inu_no_Mi,_Model:_Okuchi_no_Makami",
     "types": [
       "Mythical Zoan"
@@ -2483,7 +2634,7 @@
   },
   {
     "name": "Uma Uma no Mi, Model: Pegasus",
-    "id": "128",
+    "id": "135",
     "href": "/wiki/Uma_Uma_no_Mi,_Model:_Pegasus",
     "types": [
       "Mythical Zoan"
@@ -2501,8 +2652,70 @@
     }
   },
   {
+    "name": "Ryu Ryu no Mi, Model: Kirin",
+    "id": "136",
+    "href": "/wiki/Ryu_Ryu_no_Mi,_Model:_Kirin",
+    "types": [
+      "Mythical Zoan"
+    ],
+    "description": "The Ryu Ryu no Mi, Model: Kirin is a Mythical Zoan-type Devil Fruit that grants the power to transform into a qilin and half-qilin hybrid, which can put others to sleep and manifest their dreams into reality, making the user a Dream-Manifesting Human (夢具現人間, Yume Gugen Ningen?, VIZ: \"Dream-Manifesting-Man\"). The fruit was eaten by Rimoshifu Killingham.",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/e/ed/Rimoshifu_Killingham_Manga_Infobox.png",
+    "Statistics": {
+      "Japanese Name": "リュウリュウの実 モデル麒麟",
+      "Romanized Name": "Ryū Ryū no Mi Moderu Kirin",
+      "Official English Name": "Dragon-Dragon Fruit, Model: Kirin",
+      "Meaning": "Dragon, Kirin/Qilin",
+      "Usage Debut": "Chapter 1140; Episode 1170",
+      "Type": "Mythical Zoan",
+      "Current User": "Rimoshifu Killingham"
+    }
+  },
+  {
+    "name": "Ryu Ryu no Mi, Model: Nidhöggr",
+    "id": "137",
+    "href": "/wiki/Ryu_Ryu_no_Mi,_Model:_Nidh%C3%B6ggr",
+    "types": [
+      "Mythical Zoan"
+    ],
+    "description": "The Ryu Ryu no Mi, Model: Nidhöggr is a Mythical Zoan-type Devil Fruit that grants the power to transform into a hybrid or full version of Nidhöggr, a legendary dragon of Norse mythology.",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/7/7a/Ryu_Ryu_no_Mi%2C_Model_Nidh%C3%B6ggr_Infobox.png",
+    "Statistics": {
+      "Japanese Name": "リュウリュウの実 モデル ニーズホッグ",
+      "Romanized Name": "Ryū Ryū no Mi Moderu Nīzuhoggu",
+      "Official English Name": [
+        "Dragon-Dragon Fruit, Model: Nidhoggr;",
+        "Dragon-Dragon Fruit, Model: Niddhoggr (Viz; formerly)"
+      ],
+      "Meaning": "Dragon, Nidhöggr",
+      "Fruit Debut": "Chapter 1170",
+      "Usage Debut": "Chapter 1170",
+      "Type": "Mythical Zoan",
+      "Previous User": "Warrior God",
+      "Current User": "Loki"
+    }
+  },
+  {
+    "name": "Risu Risu no Mi, Model: Ratatoskr",
+    "id": "138",
+    "href": "/wiki/Risu_Risu_no_Mi,_Model:_Ratatoskr",
+    "types": [
+      "Mythical Zoan"
+    ],
+    "description": "The Risu Risu no Mi, Model: Ratatoskr is a Mythical Zoan-type Devil Fruit that grants the power to transform into a hybrid or full version of Ratatoskr, a legendary ice squirrel of ancient times. The fruit was \"eaten\" by the giant warhammer Ragnir.",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/e/e4/Ragnir_Manga_Infobox.png",
+    "Statistics": {
+      "Japanese Name": "リスリスの実 モデル氷リス（ラタトスク）",
+      "Romanized Name": "Risu Risu no Mi Moderu Ratatosuku",
+      "Official English Name": "Squirrel-Squirrel Fruit, Model: Ice Squirrel Ratatoskr",
+      "Meaning": "Squirrel, Ratatoskr",
+      "Usage Debut": "Chapter 1170",
+      "Type": "Mythical Zoan",
+      "Current User": "Ragnir"
+    }
+  },
+  {
     "name": "Inu Inu no Mi, Model: Bake-danuki",
-    "id": "129",
+    "id": "139",
     "href": "/wiki/Inu_Inu_no_Mi,_Model:_Bake-danuki",
     "types": [
       "Mythical Zoan"
@@ -2512,7 +2725,6 @@
     "Statistics": {
       "Japanese Name": "イヌイヌの実 モデル化狸",
       "Romanized Name": "Inu Inu no Mi: Moderu Bake-danuki",
-      "Official English Name": "N/A",
       "Meaning": "Dog; Monster raccoon dog",
       "Usage Debut": "One Piece: Unlimited World Red",
       "Type": "Mythical Zoan",
@@ -2521,7 +2733,7 @@
   },
   {
     "name": "Batto Batto no Mi, Model: Vampire",
-    "id": "130",
+    "id": "140",
     "href": "/wiki/Batto_Batto_no_Mi,_Model:_Vampire",
     "types": [
       "Mythical Zoan"
@@ -2532,7 +2744,7 @@
       "Japanese Name": "バットバットの実 モデル“バンパイア”",
       "Romanized Name": "Batto Batto no Mi: Moderu Banpaia",
       "Official English Name": "Bat-Bat Fruit, Model: Vampire",
-      "Meaning": "Bat",
+      "Meaning": "Bat, Vampire",
       "Fruit Debut": "One Piece: Unlimited World Red",
       "Usage Debut": "One Piece: Unlimited World Red",
       "Type": "Mythical Zoan",
@@ -2541,17 +2753,17 @@
   },
   {
     "name": "Tori Tori no Mi, Model: Nue",
-    "id": "131",
+    "id": "141",
     "href": "/wiki/Tori_Tori_no_Mi,_Model:_Nue",
     "types": [
       "Mythical Zoan"
     ],
-    "description": "The Tori Tori no Mi, Model: Nue is a non-canon Mythical Zoan-type Devil Fruit that allows its user to transform into a nue hybrid and a full nue at will. It was eaten by Toratsugu.",
+    "description": "The Tori Tori no Mi, Model: Nue is a non-canon Mythical Zoan-type Devil Fruit that allows its user to transform into a Nue hybrid and a full Nue at will. It was eaten by Toratsugu.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/f/f9/Tori_Tori_no_Mi%2C_Model_Nue_Infobox.png",
     "Statistics": {
       "Japanese Name": "トリトリの実 モデル ヌエ",
       "Romanized Name": "Tori Tori no Mi, Moderu: Nue",
-      "Meaning": "Bird",
+      "Meaning": "Bird, Nue",
       "Fruit Debut": "One Piece Art NUE",
       "Usage Debut": "One Piece Art NUE",
       "Type": "Mythical Zoan",
@@ -2559,13 +2771,31 @@
     }
   },
   {
+    "name": "Neko Neko no Mi, Model: Nekomata",
+    "id": "142",
+    "href": "/wiki/Neko_Neko_no_Mi,_Model:_Nekomata",
+    "types": [
+      "Mythical Zoan"
+    ],
+    "description": "The Neko Neko no Mi, Model: Nekomata is a non-canon Mythical Zoan-type Devil Fruit. It allows the user to transform into a nekomata, a type of cat yokai. It was eaten by Bendiger.",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/9/9e/Bendiger_Infobox.png",
+    "Statistics": {
+      "Japanese Name": "ネコネコの実 モデル猫又",
+      "Romanized Name": "Neko Neko no Mi, Moderu: Nekomata",
+      "Meaning": "Cat; Forked Cat",
+      "Usage Debut": "One Piece Premier Show 2026",
+      "Type": "Mythical Zoan",
+      "Current User": "Bendiger"
+    }
+  },
+  {
     "name": "SMILE",
-    "id": "132",
+    "id": "143",
     "href": "/wiki/SMILE",
     "types": [
       "Artificial Zoan"
     ],
-    "description": "SMILEs are artificial Zoan Devil Fruits created with SAD. They were formerly manufactured by Donquixote Doflamingo and Caesar Clown and were monopolized and consumed by the members of the Beasts Pirates, which created the classifications of the Gifters, Pleasures, and Waiters within the crew.",
+    "description": "SMILEs are high-risk, artificial Zoan-type Devil Fruits created through SAD. They were formerly manufactured by Donquixote Doflamingo and Caesar Clown and were monopolized and consumed by the members of the Beasts Pirates, which created the classifications of the Gifters, Pleasures, and Waiters within the crew.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/e/e5/SMILE_Infobox.png",
     "Statistics": {
       "Japanese Name": "SMILE（スマイル）; 人造悪魔の実（スマイル）",
@@ -2579,7 +2809,7 @@
   },
   {
     "name": "Moku Moku no Mi",
-    "id": "133",
+    "id": "144",
     "href": "/wiki/Moku_Moku_no_Mi",
     "types": [
       "Logia"
@@ -2589,10 +2819,10 @@
     "Statistics": {
       "Japanese Name": "モクモクの実",
       "Official English Name": [
-        "Smoke-Smoke Fruit (4Kids);",
-        "Plume-Plume Fruit (VIZ, Funimation);",
-        "Steam-Steam Fruit (Grand Adventure);",
-        "Seed of Smoke (Odex)"
+        "Smoke-Smoke Fruit;",
+        "Plume-Plume Fruit;",
+        "Steam-Steam Fruit;",
+        "Seed of Smoke"
       ],
       "Meaning": "Sound of billowing smoke",
       "Fruit Debut": "One Piece Magazine Vol.10",
@@ -2603,12 +2833,12 @@
   },
   {
     "name": "Suna Suna no Mi",
-    "id": "134",
+    "id": "145",
     "href": "/wiki/Suna_Suna_no_Mi",
     "types": [
       "Logia"
     ],
-    "description": "The Suna Suna no Mi is a Logia-type Devil Fruit that allows the user to create, control, and transform into sand at will, turning the user into a Sand Human (砂人間, Suna Ningen?). It was eaten by Crocodile.",
+    "description": "The Suna Suna no Mi is a Logia-type Devil Fruit that allows the user to create, control, and transform into sand at will, turning the user into a Sand Human (砂人間, Suna Ningen?, English: \"Sand Man/Person\"). It was eaten by Crocodile.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/7/7d/Suna_Suna_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "スナスナの実",
@@ -2622,12 +2852,12 @@
   },
   {
     "name": "Mera Mera no Mi",
-    "id": "135",
+    "id": "146",
     "href": "/wiki/Mera_Mera_no_Mi",
     "types": [
       "Logia"
     ],
-    "description": "The Mera Mera no Mi is a Logia-type Devil Fruit that allows the user to create, control, and transform into fire at will. It was previously eaten by Portgas D. Ace, and currently by Sabo.",
+    "description": "The Mera Mera no Mi is a Logia-type Devil Fruit that allows the user to create, control, and transform into fire at will. It was eaten by Portgas D. Ace, and two years after its reincarnation was eaten by Sabo.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/8/8c/Mera_Mera_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "メラメラの実",
@@ -2648,7 +2878,7 @@
   },
   {
     "name": "Goro Goro no Mi",
-    "id": "136",
+    "id": "147",
     "href": "/wiki/Goro_Goro_no_Mi",
     "types": [
       "Logia"
@@ -2667,12 +2897,12 @@
   },
   {
     "name": "Hie Hie no Mi",
-    "id": "137",
+    "id": "148",
     "href": "/wiki/Hie_Hie_no_Mi",
     "types": [
       "Logia"
     ],
-    "description": "The Hie Hie no Mi is a Logia-type Devil Fruit that allows the user to create, control, and transform into ice at will, turning them into a Freezing Human (氷結人間, Hyōketsu Ningen?). It was eaten by Kuzan, better known as former Admiral Aokiji.",
+    "description": "The Hie Hie no Mi is a Logia-type Devil Fruit that allows the user to create, control, and transform into ice at will, turning them into a Freezing Human (氷結人間, Hyōketsu Ningen?, Viz: \"Ice Man\", Crunchyroll: \"Freeze-Man\"). It was eaten by Kuzan, better known as former Admiral Aokiji.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/5/56/Hie_Hie_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ヒエヒエの実",
@@ -2689,12 +2919,12 @@
   },
   {
     "name": "Yami Yami no Mi",
-    "id": "138",
+    "id": "149",
     "href": "/wiki/Yami_Yami_no_Mi",
     "types": [
       "Logia"
     ],
-    "description": "The Yami Yami no Mi is a Logia-type Devil Fruit that allows the user to create, control, and transform into darkness at will, making the user a Darkness Human (闇人間, Yami Ningen?). It was eaten by Marshall D. Teach, also known as \"Blackbeard\", who stole it from Commander Thatch of the Whitebeard Pirates' 4th division after murdering him.",
+    "description": "The Yami Yami no Mi is a Logia-type Devil Fruit that allows the user to create, control, and transform into darkness at will, making the user a Darkness Human (闇人間, Yami Ningen?, English: \"Darkness Man\"). It was eaten by Marshall D. Teach, also known as \"Blackbeard\", who stole it from Commander Thatch of the Whitebeard Pirates' 4th division after murdering him.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/f/f5/Yami_Yami_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ヤミヤミの実",
@@ -2708,12 +2938,12 @@
   },
   {
     "name": "Pika Pika no Mi",
-    "id": "139",
+    "id": "150",
     "href": "/wiki/Pika_Pika_no_Mi",
     "types": [
       "Logia"
     ],
-    "description": "The Pika Pika no Mi is a Logia-type Devil Fruit that allows the user to create, control, and transform into light at will, turning the user into a Light Human (光人間, Hikari Ningen?). It enables the user to move at the speed of light and transport themself by means of reflection. It was eaten by Borsalino, also known as Admiral Kizaru.",
+    "description": "The Pika Pika no Mi is a Logia-type Devil Fruit that allows the user to create, control, and transform into light at will, turning the user into a Light Human (光人間, Hikari Ningen?, Crunchyroll: \"Light-Man\"). It enables the user to move at the speed of light and transport themself by means of reflection. It was eaten by Borsalino, also known as Admiral Kizaru.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/6/66/Pika_Pika_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ピカピカの実",
@@ -2727,19 +2957,16 @@
   },
   {
     "name": "Magu Magu no Mi",
-    "id": "140",
+    "id": "151",
     "href": "/wiki/Magu_Magu_no_Mi",
     "types": [
       "Logia"
     ],
-    "description": "The fruit's power was first shown during the Summit War of Marineford, but its name was not revealed until SBS Volume 62.",
+    "description": "The Magu Magu no Mi is a Logia-type Devil Fruit that allows the user to create, control, and transform into magma at will, turning the user into a Magma Human (マグマ人間, Maguma Ningen?, Crunchyroll: \"Magma-Man\"). It was eaten by Fleet Admiral Sakazuki, formerly known as Admiral Akainu.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/0/07/Magu_Magu_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "マグマグの実",
-      "Official English Name": [
-        "Mag-Mag Fruit (VIZ)",
-        "Magma-Magma Fruit"
-      ],
+      "Official English Name": "Mag-Mag Fruit",
       "Meaning": "Magma",
       "Usage Debut": "Chapter 554; Episode 463",
       "Type": "Logia",
@@ -2748,7 +2975,7 @@
   },
   {
     "name": "Susu Susu no Mi",
-    "id": "141",
+    "id": "152",
     "href": "/wiki/Susu_Susu_no_Mi",
     "types": [
       "Logia"
@@ -2766,12 +2993,12 @@
   },
   {
     "name": "Numa Numa no Mi",
-    "id": "142",
+    "id": "153",
     "href": "/wiki/Numa_Numa_no_Mi",
     "types": [
       "Logia"
     ],
-    "description": "With the Numa Numa no Mi, Caribou can create bottomless swamps which are impossible to escape from. If someone is caught by the swamp created by Caribou, they will sink more if they struggle. The swamp also serves as a storage space, allowing Caribou to store an infinite amount of whatever he has captured inside his body. The storage space can also be used to help carry a large surplus of food which remains edible over long periods of time, with Caribou noting that he has a month's worth of rations stored within himself. He is able to keep several weapons within himself and bring them out when he needs them. While he can keep creatures alive when they are in his swamp, he can also use the swamp to drown his opponents if he wishes to.",
+    "description": "The Numa Numa no Mi is a Logia-type Devil Fruit that allows the user to create, control, and transform into mud at will, making the user a Swamp Human (沼人間, Numa Ningen?, Funimation: \"Personal Swamp\"). It was eaten by Caribou.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/d/d3/Numa_Numa_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ヌマヌマの実",
@@ -2784,7 +3011,7 @@
   },
   {
     "name": "Gasu Gasu no Mi",
-    "id": "143",
+    "id": "154",
     "href": "/wiki/Gasu_Gasu_no_Mi",
     "types": [
       "Logia"
@@ -2802,12 +3029,12 @@
   },
   {
     "name": "Yuki Yuki no Mi",
-    "id": "144",
+    "id": "155",
     "href": "/wiki/Yuki_Yuki_no_Mi",
     "types": [
       "Logia"
     ],
-    "description": "The Yuki Yuki no Mi is a Logia-type Devil Fruit that allows the user to create, control, and transform into snow at will, turning the user into a Snow Human (雪人間, Yuki Ningen?). The fruit was eaten by Monet, but has returned to circulation following her accidental death at the hands of Caesar Clown.",
+    "description": "The Yuki Yuki no Mi is a Logia-type Devil Fruit that allows the user to create, control, and transform into snow at will, turning the user into a Snow Human (雪人間, Yuki Ningen?, English: \"Snow Woman\"). The fruit was eaten by Monet, but has returned to circulation following her accidental death at the hands of Caesar Clown.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/a/a9/Yuki_Yuki_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "ユキユキの実",
@@ -2820,12 +3047,12 @@
   },
   {
     "name": "Mori Mori no Mi",
-    "id": "145",
+    "id": "156",
     "href": "/wiki/Mori_Mori_no_Mi",
     "types": [
       "Logia"
     ],
-    "description": "The Mori Mori no Mi is a Logia-type Devil Fruit that grants the power to create, control, and transform into flora at will, making the user a Forest Human (森人間, Mori Ningen?, English adaptations: \"Woodsman\"). It was eaten by Aramaki, better known as Admiral Ryokugyu.",
+    "description": "The Mori Mori no Mi is a Logia-type Devil Fruit that grants the user the power to create, control, and transform into flora at will, making the user a Forest Human (森人間, Mori Ningen?, English adaptations: \"Woodsman\"). It was eaten by Aramaki, better known as Admiral Ryokugyu.",
     "image": "https://static.wikia.nocookie.net/onepiece/images/2/23/Mori_Mori_no_Mi_Infobox.png",
     "Statistics": {
       "Japanese Name": "モリモリの実",
